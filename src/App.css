@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.primer_contenedor {
+  height: 100vh;
+  display: flex;
+  overflow-x: auto;
+}
+
+.main_contenedor {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 16rem 1fr;
+}
+
+

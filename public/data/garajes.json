@@ -1,0 +1,5734 @@
+[
+    {
+      "idc": "901",
+      "empresa": [
+            {
+                "ide": "",
+                "razonSocial": "CONCETRADOR UNICO LABO"
+            }
+          ]
+        ,
+      "direccion": "CU LABO SRDU",
+	  "localidad": "Caba",
+	  "provincia":"Buenos Aires",
+      "zona":"AMBA",
+      "ip": "172.21.89.210"
+	
+    }, 
+    {
+      "idc": "915",
+      "empresa": [
+            {
+                "ide": "",
+                "razonSocial": "CONCETRADOR UNICO LASER"
+            }
+          ]
+        ,
+      "direccion": "CU VIRTUAL LASER",
+	  "localidad": "Caba",
+	  "provincia":"Buenos Aires",
+      "zona":"AMBA",
+      "ip": "172.29.152.99"
+	
+    },
+    {
+      "idc": "917",
+      "empresa": [
+            {
+                "ide": "",
+                "razonSocial": "CONCETRADOR UNICO SONDA"
+            }
+          ]
+        ,
+      "direccion": "CU VIRTUAL SONDA",
+	  "localidad": "Caba",
+	  "provincia":"Buenos Aires",
+      "zona":"AMBA",
+      "ip": "172.29.152.18"
+	
+    },
+    {
+        "idc": "2",
+        "empresa": [
+          {
+            "ide": "11",
+            "razonSocial": "GENERAL TOMAS GUIDO S.A.C.I.F."
+          }
+        ]
+        ,
+        "direccion": "Ministro Brin 1247",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.0.35"
+      },
+      {
+        "idc": "6",
+        "empresa": [
+          {
+            "ide": "359",
+            "razonSocial": "Transpuntano SAPEM"
+          }
+        ],
+        "direccion": "Ruta 3 Km 0,5",
+        "localidad": "CAPITAL",
+        "provincia": "SAN LUIS",
+        "zona": "NACIONAL",
+        "ip": "172.25.1.2"
+      },
+      {
+        "idc": "7",
+        "empresa": [
+          {
+            "ide": "552",
+            "razonSocial": "VIA 51 VIAJES SA"
+          }
+        ],
+        "direccion": "Lamadrid 290",
+        "localidad": "BAHIA BLANCA",
+        "provincia": "BUENOS AIRES",
+        "zona": "NACIONAL",
+        "ip": "172.25.1.18"
+      },
+      {
+        "idc": "8",
+        "empresa": [
+          {
+            "ide": "6",
+            "razonSocial": "TRANSPORTES AUTOMOTORES CALLAO S.A."
+          }
+        ]
+        ,
+        "direccion": "Pedro de Lujan 2070 (Esq. Vieytes)",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.50.2"
+      },
+      {
+        "idc": "9",
+        "empresa": [
+          {
+            "ide": "3",
+            "razonSocial": "D.O.T.A. S.A. DE TRANSPORTE AUTOMOTOR"
+          },
+          {
+            "ide": "4",
+            "razonSocial": "NUDO S.A."
+          },
+          {
+            "ide": "5",
+            "razonSocial": "TRANSPORTES RIO GRANDE S.A.C.I.F."
+          },     
+          {
+            "ide": "10",
+            "razonSocial": "TRANSPORTES LOPE DE VEGA S.A.C.I."
+          },
+          {
+            "ide": "16",
+            "razonSocial": "EMPRESA DE TRANSP. TTE. GRAL. ROCA S.A"
+          },
+          {
+            "ide": "21",
+            "razonSocial": "TRANSPORTE LARRAZABAL C.I.S.A"
+          }
+        ],
+        "direccion": "Mom 3801 (esq. Echauri)",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.19.2"
+      },
+      {
+        "idc": "10",
+        "empresa": [
+          {
+            "ide": "6",
+            "razonSocial": "TRANSPORTES AUTOMOTORES CALLAO S.A."
+          }
+        ],
+        "direccion": "Av. Sta. Fe 4927",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.50.229"
+      },
+      {
+        "idc": "13",
+        "empresa": [
+          {
+            "ide": "9",
+            "razonSocial": "LA NUEVA METROPOL S.A.T.A.C.I."
+          }
+        ],
+        "direccion": "Av. 520 entre 117 y 118, Tolosa Mercado regional",
+        "localidad": "LA PLATA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.26.2"
+      },
+      {
+        "idc": "14",
+        "empresa": [
+          {
+            "ide": "9",
+            "razonSocial": "LA NUEVA METROPOL S.A.T.A.C.I."
+          }
+        ],
+        "direccion": "H. Irigoyen y Catamarca 56",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.26.34"
+      },
+      {
+        "idc": "15",
+        "empresa": [
+          {
+            "ide": "9",
+            "razonSocial": "LA NUEVA METROPOL S.A.T.A.C.I."
+          }
+        ],
+        "direccion": "Ruta 12 (Ruta Nac. 6) Km 83,5",
+        "localidad": "ZARATE",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.26.66"
+      },
+      {
+        "idc": "19",
+        "empresa": [
+          {
+            "ide": "3",
+            "razonSocial": "D.O.T.A. S.A. DE TRANSPORTE AUTOMOTOR"
+          },
+          {
+            "ide": "4",
+            "razonSocial": "NUDO S.A."
+          },
+          {
+            "ide": "5",
+            "razonSocial": "TRANSPORTES RIO GRANDE S.A.C.I.F."
+          },
+          {
+            "ide": "7",
+            "razonSocial": "TRANSPORTES AUTOMOTORES RIACHUELO S.A."
+          },
+          {
+            "ide": "16",
+            "razonSocial": "EMPRESA DE TRANSP. TTE. GRAL. ROCA S.A"
+          },
+          {
+            "ide": "21",
+            "razonSocial": "TRANSPORTE LARRAZABAL C.I.S.A."
+          },
+          {
+            "ide": "23",
+            "razonSocial": "ROCARAZA S.A."
+          }
+        ],
+        "direccion": "Camino de la Ribera Sur Km. 14,900 (Pte. La Noria)",
+        "localidad": "LOMAS DE ZAMORA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.11.2"
+      },
+      {
+        "idc": "20",
+        "empresa": [
+          {
+            "ide": "12",
+            "razonSocial": "NUEVOS RUMBOS S.A.T.A.C.I.F.I."
+          },
+          {
+            "ide": "13",
+            "razonSocial": "17 DE AGOSTO"
+          }
+        ],
+        "direccion": "Castañares 2237",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.24.230"
+      },
+      {
+        "idc": "21",
+        "empresa": [
+          {
+            "ide": "12",
+            "razonSocial": "NUEVOS RUMBOS S.A.T.A.C.I.F.I."
+          },
+          {
+            "ide": "13",
+            "razonSocial": "17 DE AGOSTO"
+          }
+        ],
+        "direccion": "Castañares 2451",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.24.194"
+      },
+      {
+        "idc": "22",
+        "empresa": [
+          {
+            "ide": "12",
+            "razonSocial": "NUEVOS RUMBOS S.A.T.A.C.I.F.I."
+          },
+          {
+            "ide": "13",
+            "razonSocial": "17 DE AGOSTO"
+          }
+        ],
+        "direccion": "Varela 1628",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.23.2"
+      },
+      {
+        "idc": "23",
+        "empresa": [
+          {
+            "ide": "4",
+            "razonSocial": "NUDO S.A."
+          },
+          {
+            "ide": "14",
+            "razonSocial": "TRANSP. AUTOMOTORES 12 DE OCTUBRE S.A.C."
+          }
+        ],
+        "direccion": "Medina 1736",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.37.2"
+      },
+      {
+        "idc": "24",
+        "empresa": [
+          {
+            "ide": "15",
+            "razonSocial": "TRANSPORTES COLEGIALES S.A.C.I."
+          }
+        ],
+        "direccion": "Av. Amancio Alcorta 3255",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.40.230"
+      },
+      {
+        "idc": "25",
+        "empresa": [
+          {
+            "ide": "15",
+            "razonSocial": "TRANSPORTES COLEGIALES S.A.C.I."
+          }
+        ],
+        "direccion": "Mom 2142 (Esq. Salvigny)",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.40.2"
+      },
+      {
+        "idc": "26",
+        "empresa": [
+          {
+            "ide": "11",
+            "razonSocial": "GENERAL TOMAS GUIDO S.A.C.I.F."
+          },
+          {
+            "ide": "23",
+            "razonSocial": "ROCARAZA S.A."
+          }
+        ],
+        "direccion": "Croacia 3280",
+        "localidad": "CIUDADELA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.18.130"
+      },
+      {
+        "idc": "27",
+        "empresa": [
+          {
+            "ide": "23",
+            "razonSocial": "ROCARAZA S.A."
+          }
+        ],
+        "direccion": "Av. Pres. Arturo U. Illia 647",
+        "localidad": "RAMOS MEJIA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.57.2"
+      },
+      {
+        "idc": "28",
+        "empresa": [
+          {
+            "ide": "17",
+            "razonSocial": "LINEA 10 S.A."
+          },
+          {
+            "ide": "18",
+            "razonSocial": "LINEA 17 S.A."
+          }
+        ],
+        "direccion": "Camacua 6121",
+        "localidad": "LANUS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.39.226"
+      },
+      {
+        "idc": "29",
+        "empresa": [
+          {
+            "ide": "17",
+            "razonSocial": "LINEA 10 S.A."
+          },
+          {
+            "ide": "18",
+            "razonSocial": "LINEA 17 S.A."
+          }
+        ],
+        "direccion": "Boulevard de los Italianos 1840",
+        "localidad": "LANUS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.38.2"
+      },
+      {
+        "idc": "30",
+        "empresa": [
+          {
+            "ide": "17",
+            "razonSocial": "LINEA 10 S.A."
+          },
+          {
+            "ide": "18",
+            "razonSocial": "LINEA 17 S.A."
+          }
+        ],
+        "direccion": "Camacua 6060",
+        "localidad": "LANUS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.39.2"
+      },
+      {
+        "idc": "33",
+        "empresa": [
+          {
+            "ide": "27",
+            "razonSocial": "LINEA 71 S.A."
+          }
+        ],
+        "direccion": "9 de Julio 4051",
+        "localidad": "BOULOGNE",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.45.2"
+      },
+      {
+        "idc": "34",
+        "empresa": [
+          {
+            "ide": "39",
+            "razonSocial": "TRANSPORTES SESENTA Y OCHO S.R.L."
+          }
+        ],
+        "direccion": "Ecuador 82",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.34.20"
+      },
+      {
+        "idc": "35",
+        "empresa": [
+          {
+            "ide": "39",
+            "razonSocial": "TRANSPORTES SESENTA Y OCHO S.R.L."
+          }
+        ],
+        "direccion": "Sánchez de Loria 746 e/México y Agrelo",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.34.2"
+      },
+      {
+        "idc": "36",
+        "empresa": [
+          {
+            "ide": "20",
+            "razonSocial": "EMPRESA TANDILENSE S.A.C.I.F.I.Y DE S."
+          }
+        ],
+        "direccion": "Cap. Justo G. de Bermúdez 3318",
+        "localidad": "OLIVOS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.35.2"
+      },
+      {
+        "idc": "37",
+        "empresa": [
+          {
+            "ide": "20",
+            "razonSocial": "EMPRESA TANDILENSE S.A.C.I.F.I.Y DE S."
+          }
+        ],
+        "direccion": "Ayolas 458",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.35.226"
+      },
+      {
+        "idc": "38",
+        "empresa": [
+          {
+            "ide": "26",
+            "razonSocial": "LINEA 22 S.A."
+          }
+        ],
+        "direccion": "Lavalleja 127",
+        "localidad": "QUILMES",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.42.2"
+      },
+      {
+        "idc": "40",
+        "empresa": [
+          {
+            "ide": "7",
+            "razonSocial": "TRANSPORTES AUTOMOTORES RIACHUELO S.A."
+          }
+        ],
+        "direccion": "Facundo Quiroga 1020",
+        "localidad": "AVELLANEDA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.41.2"
+      },
+      {
+        "idc": "41",
+        "empresa": [
+          {
+            "ide": "19",
+            "razonSocial": "GENERAL PUEYRREDON S.A.T.C.I."
+          }
+        ],
+        "direccion": "Juan Zufriategui 4871",
+        "localidad": "VILLA MARTELLI",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.54.2"
+      },
+      {
+        "idc": "42",
+        "empresa": [
+          {
+            "ide": "20",
+            "razonSocial": "EMPRESA TANDILENSE S.A.C.I.F.I.Y DE S."
+          }
+        ],
+        "direccion": "Francisco Beiró 3457 y San Lorenzo",
+        "localidad": "OLIVOS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.35.194"
+      },
+      {
+        "idc": "43",
+        "empresa": [
+          {
+            "ide": "7",
+            "razonSocial": "TRANSPORTES AUTOMOTORES RIACHUELO S.A."
+          },
+          {
+            "ide": "11",
+            "razonSocial": "GENERAL TOMAS GUIDO S.A.C.I.F."
+          },
+          {
+            "ide": "96",
+            "razonSocial": "COMPAÑIA ANDRADE EMPRESA DE TRANSPORTE DE PASAJEROS S.R.L."
+          }
+        ],
+        "direccion": "Coronel Aguilar 3217",
+        "localidad": "LANUS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.53.2"
+      },
+      {
+        "idc": "44",
+        "empresa": [
+          {
+            "ide": "29",
+            "razonSocial": "COLECTIVEROS UNIDOS S.A."
+          }
+        ],
+        "direccion": "Bynon 6982 y Cuzco",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.47.227"
+      },
+      {
+        "idc": "45",
+        "empresa": [
+          {
+            "ide": "23",
+            "razonSocial": "ROCARAZA S.A."
+          },
+          {
+            "ide": "29",
+            "razonSocial": "COLECTIVEROS UNIDOS S.A."
+          }
+        ],
+        "direccion": "Castelli 435",
+        "localidad": "VILLA CIUDADELA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.47.2"
+      },
+      {
+        "idc": "46",
+        "empresa": [
+          {
+            "ide": "30",
+            "razonSocial": "BERNARDINO RIVADAVIA S.A.T.A."
+          }
+        ],
+        "direccion": "Mariano Santamaría 3517",
+        "localidad": "SAN JUSTO",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.52.2"
+      },
+      {
+        "idc": "48",
+        "empresa": [
+          {
+            "ide": "30",
+            "razonSocial": "BERNARDINO RIVADAVIA S.A.T.A."
+          }
+        ],
+        "direccion": "Av. Vélez Sarsfield 831",
+        "localidad": "VILLA CELINA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.49.2"
+      },
+      {
+        "idc": "49",
+        "empresa": [
+          {
+            "ide": "36",
+            "razonSocial": "JUAN B. JUSTO S.A.T.C.I."
+          }
+        ],
+        "direccion": "San Cayetano 3180 (esq. Colectora Gral Paz)",
+        "localidad": "CIUDADELA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.44.2"
+      },
+      {
+        "idc": "50",
+        "empresa": [
+          {
+            "ide": "11",
+            "razonSocial": "GENERAL TOMAS GUIDO S.A.C.I.F."
+          },
+          {
+            "ide": "35",
+            "razonSocial": "EMP.TRANSP.AUTOM.DE PASAJEROS S.A.C.I.F."
+          }
+        ],
+        "direccion": "Fabian Onzari 2150",
+        "localidad": "LANUS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.51.2"
+      },
+      {
+        "idc": "51",
+        "empresa": [
+          {
+            "ide": "33",
+            "razonSocial": "TRANSPORTE ESCALADA S.A.T."
+          }
+        ],
+        "direccion": "Rio Negro 10200",
+        "localidad": "PABLO PODESTA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.32.2"
+      },
+      {
+        "idc": "53",
+        "empresa": [
+          {
+            "ide": "31",
+            "razonSocial": "EL PUENTE S.A.T."
+          }
+        ],
+        "direccion": "Bernardino Rivadavia 548",
+        "localidad": "VALENTIN ALSINA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.27.2"
+      },
+      {
+        "idc": "55",
+        "empresa": [
+          {
+            "ide": "34",
+            "razonSocial": "TRANSPORTE SAN CAYETANO S.A.C"
+          }
+        ],
+        "direccion": "Crisologo Larralde y J. Escalada",
+        "localidad": "MORON",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.36.2"
+      },
+      {
+        "idc": "56",
+        "empresa": [
+          {
+            "ide": "37",
+            "razonSocial": "TTES. AUTOMOTORES DE PASAJEROS SIGLO VEINTIUNO S.A."
+          }
+        ],
+        "direccion": "Virrey Liniers 1350",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.58.2"
+      },
+      {
+        "idc": "57",
+        "empresa": [
+          {
+            "ide": "32",
+            "razonSocial": "TRANSPORTES AVENIDA BERNARDO ADER S.A."
+          }
+        ],
+        "direccion": "Guayaquil 381",
+        "localidad": "BOULOGNE",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.31.2"
+      },
+      {
+        "idc": "58",
+        "empresa": [
+          {
+            "ide": "22",
+            "razonSocial": "LOS CONSTITUYENTES S.A.T."
+          },
+          {
+            "ide": "32",
+            "razonSocial": "TRANSPORTES AVENIDA BERNARDO ADER S.A."
+          }
+        ],
+        "direccion": "Italia 7353",
+        "localidad": "JOSE LEON SUAREZ",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.21.2"
+      },
+      {
+        "idc": "59",
+        "empresa": [
+          {
+            "ide": "10",
+            "razonSocial": "TRANSPORTES LOPE DE VEGA S.A.C.I."
+          }
+        ],
+        "direccion": "General Piran 1881",
+        "localidad": "VILLA CELINA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.18.229"
+      },
+      {
+        "idc": "60",
+        "empresa": [
+          {
+            "ide": "4",
+            "razonSocial": "NUDO S.A."
+          },
+          {
+            "ide": "5",
+            "razonSocial": "TRANSPORTES RIO GRANDE S.A.C.I.F."
+          },
+          {
+            "ide": "21",
+            "razonSocial": "TRANSPORTE LARRAZABAL C.I.S.A."
+          }
+        ],
+        "direccion": "Monte 7450",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.10.22"
+      },
+      {
+        "idc": "61",
+        "empresa": [
+          {
+            "ide": "4",
+            "razonSocial": "NUDO S.A."
+          },
+          {
+            "ide": "5",
+            "razonSocial": "TRANSPORTES RIO GRANDE S.A.C.I.F."
+          },
+          {
+            "ide": "21",
+            "razonSocial": "TRANSPORTE LARRAZABAL C.I.S.A."
+          }
+        ],
+        "direccion": "Av. Eva Perón 7423",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.10.2"
+      },
+      {
+        "idc": "62",
+        "empresa": [
+          {
+            "ide": "9",
+            "razonSocial": "LA NUEVA METROPOL S.A.T.A.C.I."
+          },
+          {
+            "ide": "98",
+            "razonSocial": "COMPAÑIA LA ISLEÑA S.R.L."
+          }
+        ],
+        "direccion": "Ruta Provincial 24 Casi Ruta Provincial 25",
+        "localidad": "MORENO / Stefani",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.65.2"
+      },
+      {
+        "idc": "63",
+        "empresa": [
+          {
+            "ide": "11",
+            "razonSocial": "GENERAL TOMAS GUIDO S.A.C.I.F."
+          },
+          {
+            "ide": "68",
+            "razonSocial": "SAN VICENTE S.A. DE TRANSPORTES"
+          },
+          {
+            "ide": "139",
+            "razonSocial": "MICRO OMNIBUS AVENIDA S.A."
+          },
+          {
+            "ide": "96",
+            "razonSocial": "COMPAÑIA ANDRADE EMPRESA DE TRANSPORTE DE PASAJEROS S.R.L."
+          }
+        ],
+        "direccion": "Av. Presidente Bernardino Rivadavia esq. 25 de Mayo",
+        "localidad": "LANUS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.59.2"
+      },
+      {
+        "idc": "64",
+        "empresa": [
+          {
+            "ide": "11",
+            "razonSocial": "GENERAL TOMAS GUIDO S.A.C.I.F."
+          }
+        ],
+        "direccion": "Ejercito de los Andes 999",
+        "localidad": "VILLA FIORITO",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.60.2"
+      },
+      {
+        "idc": "65",
+        "empresa": [
+          {
+            "ide": "11",
+            "razonSocial": "GENERAL TOMAS GUIDO S.A.C.I.F."
+          },
+          {
+            "ide": "68",
+            "razonSocial": "SAN VICENTE S.A. DE TRANSPORTES"
+          },
+          {
+            "ide": "139",
+            "razonSocial": "MICRO OMNIBUS AVENIDA S.A."
+          }
+        ],
+        "direccion": "Av. San Martin y El Tordo",
+        "localidad": "RAFAEL CALZADA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.60.19"
+      },
+      {
+        "idc": "66",
+        "empresa": [
+          {
+            "ide": "36",
+            "razonSocial": "JUAN B. JUSTO S.A.T.C.I."
+          }
+        ],
+        "direccion": "Gallardo 236",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.44.230"
+      },
+      {
+        "idc": "67",
+        "empresa": [
+          {
+            "ide": "9",
+            "razonSocial": "LA NUEVA METROPOL S.A.T.A.C.I."
+          },
+          {
+            "ide": "98",
+            "razonSocial": "COMPAÑIA LA ISLEÑA S.R.L."
+          }
+        ],
+        "direccion": "Docente Serantes de Alvear 1700",
+        "localidad": "ESCOBAR",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.26.99"
+      },
+      {
+        "idc": "68",
+        "empresa": [
+          {
+            "ide": "4",
+            "razonSocial": "NUDO S.A."
+          }
+        ],
+        "direccion": "Timoteo Gordillo 5573",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.15.2"
+      },
+      {
+        "idc": "70",
+        "empresa": [
+          {
+            "ide": "4",
+            "razonSocial": "NUDO S.A."
+          },
+          {
+            "ide": "5",
+            "razonSocial": "TRANSPORTES RIO GRANDE S.A.C.I.F."
+          }
+        ],
+        "direccion": "Av. Gral. Fernández de la Cruz 3154/60",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.190.28"
+      },
+      {
+        "idc": "73",
+        "empresa": [
+          {
+            "ide": "327",
+            "razonSocial": "Bahía Transporte SAPEM"
+          }
+        ],
+        "direccion": "Brikman 1650",
+        "localidad": "BAHIA BLANCA",
+        "provincia": "BUENOS AIRES",
+        "zona": "NACIONAL",
+        "ip": "172.25.0.98"
+      },
+      {
+        "idc": "74",
+        "empresa": [
+          {
+            "ide": "328",
+            "razonSocial": "Lemos y Rodriguez S.A. (Rastreador Fournier)"
+          }
+        ],
+        "direccion": "Rivadavia 2356",
+        "localidad": "BAHIA BLANCA",
+        "provincia": "BUENOS AIRES",
+        "zona": "NACIONAL",
+        "ip": "172.25.0.114"
+      },
+      {
+        "idc": "75",
+        "empresa": [
+          {
+            "ide": "329",
+            "razonSocial": "T. A. San Gabriel"
+          }
+        ],
+        "direccion": "Thompson 1751",
+        "localidad": "BAHIA BLANCA",
+        "provincia": "BUENOS AIRES",
+        "zona": "NACIONAL",
+        "ip": "172.25.0.130"
+      },
+      {
+        "idc": "76",
+        "empresa": [
+          {
+            "ide": "535",
+            "razonSocial": "La Sierras de Olavarria S.R.L."
+          }
+        ],
+        "direccion": "Alberdi 2395",
+        "localidad": "OLAVARRIA",
+        "provincia": "BUENOS AIRES",
+        "zona": "NACIONAL",
+        "ip": "172.25.0.146"
+      },
+      {
+        "idc": "79",
+        "empresa": [
+          {
+            "ide": "347",
+            "razonSocial": "Coop de Trabajo de Transporte San Fernando Limitada"
+          }
+        ],
+        "direccion": "Gobernador Ramón Correa 810",
+        "localidad": "SAN FERNANDO DEL VALLE",
+        "provincia": "CATAMARCA",
+        "zona": "NACIONAL",
+        "ip": "172.25.0.178"
+      },
+      {
+        "idc": "80",
+        "empresa": [
+          {
+            "ide": "355",
+            "razonSocial": "El Nene S.R.L"
+          }
+        ],
+        "direccion": "San Juan Bautista y Federico Pais",
+        "localidad": "SAN FERNANDO DEL VALLE",
+        "provincia": "CATAMARCA",
+        "zona": "NACIONAL",
+        "ip": "172.25.0.194"
+      },
+      {
+        "idc": "81",
+        "empresa": [
+          {
+            "ide": "348",
+            "razonSocial": "Empresa 25 de Agosto S.R.L"
+          }
+        ],
+        "direccion": "Doctor Manuel Navarro 417",
+        "localidad": "SAN FERNANDO DEL VALLE",
+        "provincia": "CATAMARCA",
+        "zona": "NACIONAL",
+        "ip": "172.25.0.210"
+      },
+      {
+        "idc": "82",
+        "empresa": [
+          {
+            "ide": "349",
+            "razonSocial": "La Rubi S.R.L"
+          }
+        ],
+        "direccion": "Pacifico Arquez S/N (28°26'10.97\"S 65°42'47.63\"W)",
+        "localidad": "POLCOS - VALLE VIEJO",
+        "provincia": "CATAMARCA",
+        "zona": "NACIONAL",
+        "ip": "172.25.0.226"
+      },
+      {
+        "idc": "83",
+        "empresa": [
+          {
+            "ide": "350",
+            "razonSocial": "Lineas GM S.R.L"
+          }
+        ],
+        "direccion": "Ruta Nacional 38 KM 6",
+        "localidad": "VALLE VIEJO",
+        "provincia": "CATAMARCA",
+        "zona": "NACIONAL",
+        "ip": "172.25.0.242"
+      },
+      {
+        "idc": "87",
+        "empresa": [
+          {
+            "ide": "463",
+            "razonSocial": "BOTACURA S.R.L."
+          }
+        ],
+        "direccion": "Av. Sarmiento 6151",
+        "localidad": "OLAVARRIA",
+        "provincia": "BUENOS AIRES",
+        "zona": "NACIONAL",
+        "ip": "172.25.1.130"
+      },
+      {
+        "idc": "88",
+        "empresa": [
+          {
+            "ide": "83",
+            "razonSocial": "MICROOMNIBUS CUARENTA Y CINCO S.A.C.I.F."
+          }
+        ],
+        "direccion": "AV. Coronel Leandro Rosales 1241",
+        "localidad": "Remedios de Escalada",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.23.18.194"
+      },
+      {
+        "idc": "89",
+        "empresa": [
+          {
+            "ide": "25",
+            "razonSocial": "LA CENTRAL DE VICENTE LOPEZ S.A."
+          },
+          {
+            "ide": "516",
+            "razonSocial": "ROSARIO GUARANI SA"
+          }
+        ],
+        "direccion": "Pres. Juan Domingo Perón 3799",
+        "localidad": "INGENIERO BUGDE",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.1.147"
+      },
+      {
+        "idc": "101",
+        "empresa": [
+          {
+            "ide": "56",
+            "razonSocial": "TRANSPORTES SANTA FE S.A.C.I."
+          }
+        ],
+        "direccion": "Jorge Newbery 3943",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.190.2"
+      },
+      {
+        "idc": "102",
+        "empresa": [
+          {
+            "ide": "2",
+            "razonSocial": "TRANSPORTES SGTO.CABRAL SOC.COLECTIVA"
+          }
+        ],
+        "direccion": "Rocha 1319",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.25.190.10"
+      },
+      {
+        "idc": "103",
+        "empresa": [
+          {
+            "ide": "25",
+            "razonSocial": "LA CENTRAL DE VICENTE LOPEZ S.A."
+          }
+        ],
+        "direccion": "Ruta provincial 36 N° 7601 - Gutiérrez, Partido de Florencio Varela.",
+        "localidad": "FLORENCIO VARELA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.230.2"
+      },
+      {
+        "idc": "104",
+        "empresa": [
+          {
+            "ide": "25",
+            "razonSocial": "LA CENTRAL DE VICENTE LOPEZ S.A."
+          }
+        ],
+        "direccion": "Calle 520 y 116 al lado del mercado de la Plata",
+        "localidad": "LA PLATA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.230.34"
+      },
+      {
+        "idc": "105",
+        "empresa": [
+          {
+            "ide": "40",
+            "razonSocial": "TRANPORTES VEINTIDOS DE SETIEMBRE S.A.C."
+          }
+        ],
+        "direccion": "Las Heras 2168",
+        "localidad": "RAMOS MEJIA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.230.66"
+      },
+      {
+        "idc": "106",
+        "empresa": [
+          {
+            "ide": "41",
+            "razonSocial": "VUELTA DE ROCHA S.A.T.C.I."
+          }
+        ],
+        "direccion": "Carlos F Melo 290",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.230.98"
+      },
+      {
+        "idc": "107",
+        "empresa": [
+          {
+            "ide": "52",
+            "razonSocial": "LINEA DE MICROOMNIBUS 47 S.A.T.C.F.I."
+          },
+          {
+            "ide": "53",
+            "razonSocial": "TRANSPORTES NUEVA CHICAGO C.I.S.A."
+          }
+        ],
+        "direccion": "Olavarría 3895",
+        "localidad": "VILLA CELINA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.230.130"
+      }, {
+        "idc": "108",
+        "empresa": [
+          {
+            "ide": "25",
+            "razonSocial": "LA CENTRAL DE VICENTE LOPEZ S.A."
+          }
+        ],
+        "direccion": "Av Brasil y Hornos (debajo del puente)",
+        "localidad": "CABA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.230.162"
+     },
+     {
+        "idc": "110",
+        "empresa": [
+          {
+            "ide": "6",
+            "razonSocial": "TRANSPORTES AUTOMOTORES CALLAO S.A."
+          }
+        ],
+        "direccion": "Av. Senador Benito Ferro 2442 y Urquiza",
+        "localidad": "JOSÉ INGENIEROS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.230.226"
+     },
+     {
+        "idc": "111",
+        "empresa": [
+          {
+            "ide": "51",
+            "razonSocial": "4 DE SEPTIEMBRE S.A.T.C.P."
+          }
+        ],
+        "direccion": "Av. Hipólito Yrigoyen 5432",
+        "localidad": "LANUS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.231.2"
+     },
+     {
+        "idc": "112",
+        "empresa": [
+          {
+            "ide": "50",
+            "razonSocial": "EMPRESA ANTARTIDA ARGENTINA S.A.T."
+          }
+        ],
+        "direccion": "Gral. Güemes 496 (Esq. Av. Mujeres Argentinas)",
+        "localidad": "SARANDI",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.231.34"
+     },
+     {
+        "idc": "113",
+        "empresa": [
+          {
+            "ide": "25",
+            "razonSocial": "LA CENTRAL DE VICENTE LOPEZ S.A."
+          },
+          {
+            "ide": "516",
+            "razonSocial": "ROSARIO GUARANI SA"
+          }
+        ],
+        "direccion": "Boulogne Sur Mer y Colectora Au. Ricchieri",
+        "localidad": "TAPIALES",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.231.66"
+     },
+     {
+        "idc": "114",
+        "empresa": [
+          {
+            "ide": "43",
+            "razonSocial": "CARDENAS S.A. EMPRESA DE TRANSPORTES"
+          }
+        ],
+        "direccion": "Monseñor Bufano 4920",
+        "localidad": "LA TABLADA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.231.98"
+     },
+     {
+        "idc": "115",
+        "empresa": [
+          {
+            "ide": "55",
+            "razonSocial": "TRANSPORTES SUR-NOR C.I.S.A."
+          }
+        ],
+        "direccion": "Sdor. F. Quindimil 4201",
+        "localidad": "AVELLANEDA",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.231.130"
+     },
+     {
+        "idc": "116",
+        "empresa": [
+          {
+            "ide": "88",
+            "razonSocial": "ALMAFUERTE S.A.T.A.C.I."
+          }
+        ],
+        "direccion": "Av. Don Bosco 3521",
+        "localidad": "MORON",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.240.50"
+     },
+     {
+        "idc": "119",
+        "empresa": [
+          {
+            "ide": "11",
+            "razonSocial": "GENERAL TOMAS GUIDO S.A.C.I.F."
+          },
+          {
+            "ide": "68",
+            "razonSocial": "SAN VICENTE S.A. DE TRANSPORTES"
+          }
+        ],
+        "direccion": "Av. Espora 3908",
+        "localidad": "BURZACO",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.232.2"
+     },
+     {
+        "idc": "120",
+        "empresa": [
+          {
+            "ide": "11",
+            "razonSocial": "GENERAL TOMAS GUIDO S.A.C.I.F."
+          },
+          {
+            "ide": "68",
+            "razonSocial": "SAN VICENTE S.A. DE TRANSPORTES"
+          }
+        ],
+        "direccion": "Av. Vicepresidente Alsina 1683",
+        "localidad": "LONGCHAMPS",
+        "provincia": "BUENOS AIRES",
+        "zona": "AMBA",
+        "ip": "172.24.232.34"
+     },
+     {
+      "idc": "121",
+      "empresa": [
+        {
+          "ide": "54",
+          "razonSocial": "EMPRESA LINEA 216 S.A. DE TRANSPORTE"
+        }
+      ],
+      "direccion": "Donato Álvarez 139 (esq. Cochabamba)",
+      "localidad": "MORON",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.232.66"
+   },
+   {
+      "idc": "122",
+      "empresa": [
+        {
+          "ide": "54",
+          "razonSocial": "EMPRESA LINEA 216 S.A. DE TRANSPORTE"
+        }
+      ],
+      "direccion": "Bella Vista 5650",
+      "localidad": "MERLO",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.232.98"
+   },
+   {
+      "idc": "124",
+      "empresa": [
+        {
+          "ide": "69",
+          "razonSocial": "MICRO OMNIBUS NORTE S.A."
+        }
+      ],
+      "direccion": "Panamericana ramal Campana KM 42 1/2",
+      "localidad": "INGENIERO MASCHWITZ",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.232.162"
+   },
+   {
+      "idc": "125",
+      "empresa": [
+        {
+          "ide": "69",
+          "razonSocial": "MICRO OMNIBUS NORTE S.A."
+        }
+      ],
+      "direccion": "Av. Pedro de Lujan 2570/90 esquina Santa Elena",
+      "localidad": "CABA",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.232.194"
+   },
+   {
+      "idc": "127",
+      "empresa": [
+        {
+          "ide": "47",
+          "razonSocial": "EMP.DE TRANSP. PEDRO DE MENDOZA C.I.S.A."
+        }
+      ],
+      "direccion": "Rocha 965",
+      "localidad": "CABA",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.233.2"
+   },
+   {
+      "idc": "128",
+      "empresa": [
+        {
+          "ide": "49",
+          "razonSocial": "AZUL S.A. DE TRANSPORTE AUTOMOTOR"
+        }
+      ],
+      "direccion": "Luis Silveyra 3710",
+      "localidad": "BOULOGNE",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.233.34"
+   },
+   {
+      "idc": "129",
+      "empresa": [
+        {
+          "ide": "42",
+          "razonSocial": "MICROOMNIBUS BARRANCAS DE BELGRANO S.A."
+        }
+      ],
+      "direccion": "Montesquieu 384",
+      "localidad": "CABA",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.233.66"
+   },
+   {
+      "idc": "130",
+      "empresa": [
+        {
+          "ide": "71",
+          "razonSocial": "EMPRESA DE TRANSPORTE AMERICA S.A.C.I."
+        }
+      ],
+      "direccion": "Av. Senador Benito Ferro 2596 y Urquiza",
+      "localidad": "JOSÉ INGENIEROS",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.233.98"
+   },
+   {
+      "idc": "131",
+      "empresa": [
+        {
+          "ide": "84",
+          "razonSocial": "MICROOMNIBUS CIUDAD DE BS.AS. S.A.T.C.I"
+        }
+      ],
+      "direccion": "Luna 1297",
+      "localidad": "CABA",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.233.130"
+   },
+   {
+      "idc": "132",
+      "empresa": [
+        {
+          "ide": "24",
+          "razonSocial": "TRANSPORTES NUEVE DE JULIO S.A.C."
+        },
+        {
+          "ide": "37",
+          "razonSocial": "TTES. AUTOMOTORES DE PASAJEROS SIGLO VEINTIUNO S.A."
+        }
+      ],
+      "direccion": "Francisco de Viedma 6824",
+      "localidad": "CABA",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.233.162"
+   },
+   {
+      "idc": "134",
+      "empresa": [
+        {
+          "ide": "49",
+          "razonSocial": "AZUL S.A. DE TRANSPORTE AUTOMOTOR"
+        }
+      ],
+      "direccion": "Avenida Dardo Rocha 2111 - Ruta 25",
+      "localidad": "PILAR",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.233.226"
+   },
+   {
+      "idc": "135",
+      "empresa": [
+        {
+          "ide": "49",
+          "razonSocial": "AZUL S.A. DE TRANSPORTE AUTOMOTOR"
+        }
+      ],
+      "direccion": "Av. Piovano 4715 (Ruta 5 Km. 39,500)",
+      "localidad": "MORENO",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.234.2"
+   },
+   {
+      "idc": "136",
+      "empresa": [
+        {
+          "ide": "49",
+          "razonSocial": "AZUL S.A. DE TRANSPORTE AUTOMOTOR"
+        }
+      ],
+      "direccion": "Maipu  45",
+      "localidad": "VTE. LOPEZ",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.234.34"
+   },
+   {
+      "idc": "137",
+      "empresa": [
+        {
+          "ide": "171",
+          "razonSocial": "ALMAFUERTE EMPRESA DE TRANSPORTE S.A.C.I. E I"
+        }
+      ],
+      "direccion": "J.M.Rosas 7650",
+      "localidad": "ISIDRO CASANOVA",
+      "provincia": "BUENOS AIRES",
+      "zona": "AMBA",
+      "ip": "172.24.234.66"
+   },
+   {
+    "idc": "138",
+    "empresa": [
+      {
+        "ide": "171",
+        "razonSocial": "ALMAFUERTE EMPRESA DE TRANSPORTE S.A.C.I. E I"
+      }
+    ],
+    "direccion": "Ruta 3 Km 23,5 (J.M Rosas 7845)",
+    "localidad": "ISIDRO CASANOVA",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.234.98"
+ },
+ {
+    "idc": "139",
+    "empresa": [
+      {
+        "ide": "162",
+        "razonSocial": "TRANSPORTES UNIDOS DE MERLO S.A.C.I.I."
+      }
+    ],
+    "direccion": "Av. Otero 132",
+    "localidad": "PONTEVEDRA",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.234.130"
+ },
+ {
+    "idc": "140",
+    "empresa": [
+      {
+        "ide": "52",
+        "razonSocial": "LINEA DE MICROOMNIBUS 47 S.A.T.C.F.I."
+      },
+      {
+        "ide": "53",
+        "razonSocial": "TRANSPORTES NUEVA CHICAGO C.I.S.A."
+      }
+    ],
+    "direccion": "A. Coronel Roca 6337",
+    "localidad": "CABA",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.234.162"
+ },
+ {
+    "idc": "141",
+    "empresa": [
+      {
+        "ide": "97",
+        "razonSocial": "COMPAÑIA LA PAZ AMADOR MOURE S.A.I.F.I. Y A."
+      },
+      {
+        "ide": "322",
+        "razonSocial": "AUTOBUSES BUENOS AIRES S.R.L"
+      }
+    ],
+    "direccion": "Ejercito de los Andes 1319",
+    "localidad": "LOMAS DE ZAMORA",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.234.194"
+ },
+ {
+    "idc": "142",
+    "empresa": [
+      {
+        "ide": "116",
+        "razonSocial": "EMPRESA J.M. EZEIZA S.R.L."
+      },
+      {
+        "ide": "123",
+        "razonSocial": "EXPRESO ESTEBAN ECHEVERRIA S.R.L."
+      }
+    ],
+    "direccion": "Sudamerica 1032 (Ruta 205 Km 45,5)",
+    "localidad": "CARLOS SPEGAZZINI",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.234.226"
+ },
+ {
+    "idc": "144",
+    "empresa": [
+      {
+        "ide": "133",
+        "razonSocial": "LA PRIMERA DE MARTINEZ S.A."
+      }
+    ],
+    "direccion": "Nuestras Malvinas 2275",
+    "localidad": "BOULOGNE",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.235.34"
+ },
+ {
+    "idc": "145",
+    "empresa": [
+      {
+        "ide": "203",
+        "razonSocial": "YITOS S.A."
+      }
+    ],
+    "direccion": "Alvaro Barros y Arroyo Santa Catalina",
+    "localidad": "LUIS GUILLON",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.235.66"
+ },
+ {
+    "idc": "146",
+    "empresa": [
+      {
+        "ide": "163",
+        "razonSocial": "TRANSPORTES VILLA BOSCH S.A.C.e I."
+      }
+    ],
+    "direccion": "Av. Benito Perez Galdos 9990, esquina San Javier",
+    "localidad": "PABLO PODESTA",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.235.98"
+ },
+ {
+    "idc": "147",
+    "empresa": [
+      {
+        "ide": "143",
+        "razonSocial": "MICRO OMNIBUS MITRE S.A"
+      }
+    ],
+    "direccion": "Vicente Fidel Lopez 1200",
+    "localidad": "TEMPERLEY",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.235.130"
+ },
+ {
+    "idc": "148",
+    "empresa": [
+      {
+        "ide": "152",
+        "razonSocial": "TRANSPORTE 11 DE JUNIO S.R.L."
+      }
+    ],
+    "direccion": "San Roque 1337",
+    "localidad": "LUJAN",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.235.162"
+ },
+ {
+    "idc": "149",
+    "empresa": [
+      {
+        "ide": "152",
+        "razonSocial": "TRANSPORTE 11 DE JUNIO S.R.L."
+      }
+    ],
+    "direccion": "San Vicente y Delpila 1074",
+    "localidad": "LUJAN",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.235.194"
+ },
+ {
+    "idc": "152",
+    "empresa": [
+      {
+        "ide": "97",
+        "razonSocial": "COMPAÑIA LA PAZ AMADOR MOURE S.A.I.F.I. Y A."
+      },
+      {
+        "ide": "322",
+        "razonSocial": "AUTOBUSES BUENOS AIRES S.R.L"
+      }
+    ],
+    "direccion": "Ejercito de los Andes 999",
+    "localidad": "VILLA FIORITO",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.236.34"
+ },
+ {
+    "idc": "154",
+    "empresa": [
+      {
+        "ide": "108",
+        "razonSocial": "EMPRESA 501 S.A."
+      }
+    ],
+    "direccion": "Hipolito Yrigoyen 19192",
+    "localidad": "LONGCHAMPS",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.236.98"
+ },
+ {
+    "idc": "155",
+    "empresa": [
+      {
+        "ide": "118",
+        "razonSocial": "EMPRESA MONTE GRANDE S.A."
+      }
+    ],
+    "direccion": "Luis Trangoni N° 156",
+    "localidad": "LUIS GUILLON",
+    "provincia": "BUENOS AIRES",
+    "zona": "AMBA",
+    "ip": "172.24.236.130"
+ },
+ {
+  "idc": "157",
+  "empresa": [
+    {
+      "ide": "480",
+      "razonSocial": "COOPERATIVA DE TRABAJO 3 DE JULIO LIMITADA"
+    }
+  ],
+  "direccion": "Pedro Martini 1758",
+  "localidad": "ZARATE",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.24.236.194"
+},
+{
+  "idc": "159",
+  "empresa": [
+    {
+      "ide": "160",
+      "razonSocial": "TRANSPORTES AUTOMOTORES LANUS ESTE S.A."
+    }
+  ],
+  "direccion": "Darragueira 105",
+  "localidad": "FLORENCIO VARELA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.24.237.2"
+},
+{
+  "idc": "161",
+  "empresa": [
+    {
+      "ide": "140",
+      "razonSocial": "MICRO OMNIBUS ESTE S.A."
+    }
+  ],
+  "direccion": "Calle 9 de Julio 3349",
+  "localidad": "LANUS",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.24.237.66"
+},
+{
+  "idc": "162",
+  "empresa": [
+    {
+      "ide": "203",
+      "razonSocial": "YITOS S.A."
+    }
+  ],
+  "direccion": "Marsella 1595",
+  "localidad": "BANFIELD",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.24.237.98"
+},
+{
+  "idc": "166",
+  "empresa": [
+    {
+      "ide": "110",
+      "razonSocial": "EMPRESA DE TRANSPORTE DEL SUR S.R.L."
+    }
+  ],
+  "direccion": "Hipolito Yrigoyen 24262 (Bajo puente Pueyrredon)",
+  "localidad": "GUERNICA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.24.237.226"
+},
+{
+  "idc": "167",
+  "empresa": [
+    {
+      "ide": "157",
+      "razonSocial": "TRANSPORTE JOSE HERNANDEZ S.A.C.I."
+    }
+  ],
+  "direccion": "38 M. de Irigoyen 3510",
+  "localidad": "SAN MARTIN",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.24.238.2"
+},
+{
+  "idc": "168",
+  "empresa": [
+    {
+      "ide": "56",
+      "razonSocial": "TRANSPORTES SANTA FE S.A.C.I."
+    }
+  ],
+  "direccion": "Av. Regimiento de Patricios 1971",
+  "localidad": "CABA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.24.239.34"
+},
+{
+  "idc": "169",
+  "empresa": [
+    {
+      "ide": "47",
+      "razonSocial": "EMP.DE TRANSP. PEDRO DE MENDOZA C.I.S.A."
+    }
+  ],
+  "direccion": "Matías Sturiza 410",
+  "localidad": "OLIVOS",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.24.239.66"
+},
+{
+  "idc": "170",
+  "empresa": [
+    {
+      "ide": "54",
+      "razonSocial": "EMPRESA LINEA 216 S.A. DE TRANSPORTE"
+    }
+  ],
+  "direccion": "25 de mayo 754",
+  "localidad": "MORON",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.24.239.98"
+},
+{
+  "idc": "171",
+  "empresa": [
+    {
+      "ide": "156",
+      "razonSocial": "TRANSPORTE DEL SUR S.R.L."
+    }
+  ],
+  "direccion": "Juan de Garay 851",
+  "localidad": "LONGCHAMPS",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.24.239.130"
+},
+{
+  "idc": "181",
+  "empresa": [
+    {
+      "ide": "228",
+      "razonSocial": "EMPRESA DE TRANSPORTES 12 DE OCTUBRE SRL"
+    },
+    {
+      "ide": "230",
+      "razonSocial": "EMPRESA DE TRANSPORTES PERALTA RAMOS SRL"
+    }
+  ],
+  "direccion": "Av. Constitución 10200",
+  "localidad": "MAR DEL PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.24.238.18"
+},
+{
+  "idc": "182",
+  "empresa": [
+    {
+      "ide": "230",
+      "razonSocial": "EMPRESA DE TRANSPORTES PERALTA RAMOS SRL"
+    }
+  ],
+  "direccion": "Ramon Carillo 1641",
+  "localidad": "MAR DEL PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.24.238.34"
+},
+{
+  "idc": "183",
+  "empresa": [
+    {
+      "ide": "231",
+      "razonSocial": "EMPRESA BATAN S. A"
+    }
+  ],
+  "direccion": "Ruta 88 km 12,5",
+  "localidad": "MAR DEL PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.24.238.50"
+},
+{
+  "idc": "201",
+  "empresa": [
+    {
+      "ide": "57",
+      "razonSocial": "BUENOS AIRES BUS SOCIEDAD ANONIMA"
+    },
+    {
+      "ide": "60",
+      "razonSocial": "TRANSPORTE IDEAL SAN JUSTO S.A."
+    },
+    {
+      "ide": "61",
+      "razonSocial": "BUS DEL OESTE S.A."
+    },
+    {
+      "ide": "78",
+      "razonSocial": "D.U.V.I."
+    },
+    {
+      "ide": "79",
+      "razonSocial": "LINEA EXPRESO LINIERS S.A.I.Y C."
+    },
+    {
+      "ide": "93",
+      "razonSocial": "TRANSPORTES SOL DE MAYO C.I.S.A."
+    }
+  ],
+  "direccion": "Rosas 12145 Ruta 3 Km 27",
+  "localidad": "LAFERRERE",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.1.2"
+},
+{
+  "idc": "202",
+  "empresa": [
+    {
+      "ide": "79",
+      "razonSocial": "LINEA EXPRESO LINIERS S.A.I.Y C."
+    }
+  ],
+  "direccion": "Ruta Nº 3 Km. 48 SN, entre Calle Paraná y Calle Talaveran",
+  "localidad": "GONZALEZ CATAN",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.2.2"
+},
+{
+  "idc": "203",
+  "empresa": [
+    {
+      "ide": "78",
+      "razonSocial": "D.U.V.I."
+    },
+    {
+      "ide": "79",
+      "razonSocial": "LINEA EXPRESO LINIERS S.A.I.Y C."
+    }
+  ],
+  "direccion": "Ruta 3 Km 35 Garaje B",
+  "localidad": "GONZALEZ CATAN",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.3.2"
+},
+{
+  "idc": "204",
+  "empresa": [
+    {
+      "ide": "80",
+      "razonSocial": "EXPRESO SAN ISIDRO S.A.T.C.I.F.I."
+    }
+  ],
+  "direccion": "Ministro Brin 1247",
+  "localidad": "CABA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.4.2"
+},
+{
+  "idc": "205",
+  "empresa": [
+    {
+      "ide": "70",
+      "razonSocial": "TRANSPORTES ATLANTIDA S.A.C."
+    }
+  ],
+  "direccion": "Ruta 7 y M. Galvez",
+  "localidad": "LUJAN",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.5.2"
+},
+{
+  "idc": "206",
+  "empresa": [
+    {
+      "ide": "70",
+      "razonSocial": "TRANSPORTES ATLANTIDA S.A.C."
+    }
+  ],
+  "direccion": "Estanislao Lopez 1083",
+  "localidad": "PILAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.6.2"
+},
+{
+  "idc": "207",
+  "empresa": [
+    {
+      "ide": "81",
+      "razonSocial": "TRANSPORTES QUIRNO COSTA S.A.C.I."
+    }
+  ],
+  "direccion": "Los Nogales 1350",
+  "localidad": "TAPIALES",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.7.2"
+},
+{
+  "idc": "208",
+  "empresa": [
+    {
+      "ide": "85",
+      "razonSocial": "TRANSPORTES DEL TEJAR S.A."
+    }
+  ],
+  "direccion": "Salta 1820",
+  "localidad": "CABA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.8.2"
+},
+{
+  "idc": "209",
+  "empresa": [
+    {
+      "ide": "85",
+      "razonSocial": "TRANSPORTES DEL TEJAR S.A."
+    }
+  ],
+  "direccion": "Fray Cayetano 2512",
+  "localidad": "MUNRO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.9.2"
+},
+{
+  "idc": "211",
+  "empresa": [
+    {
+      "ide": "73",
+      "razonSocial": "UNION TRANSPORTISTAS DE EMPRESAS S.A."
+    }
+  ],
+  "direccion": "Zapiola 3787",
+  "localidad": "SAN JUSTO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.11.2"
+},
+{
+  "idc": "212",
+  "empresa": [
+    {
+      "ide": "62",
+      "razonSocial": "EXPRESO QUILMES S.A."
+    }
+  ],
+  "direccion": "Av. Pres. Dr. Néstor Kirchner 2563 (ex Av. Mitre)",
+  "localidad": "BERAZATEGUI",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.12.2"
+},
+{
+  "idc": "213",
+  "empresa": [
+    {
+      "ide": "62",
+      "razonSocial": "EXPRESO QUILMES S.A."
+    }
+  ],
+  "direccion": "Av. Las Flores 1802",
+  "localidad": "WILDE",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.13.2"
+},
+{
+  "idc": "214",
+  "empresa": [
+    {
+      "ide": "83",
+      "razonSocial": "MICROOMNIBUS CUARENTA Y CINCO S.A.C.I.F."
+    },
+    {
+      "ide": "86",
+      "razonSocial": "TRANSPORTES 270 S.A."
+    },
+    {
+      "ide": "87",
+      "razonSocial": "TRANSPORTES ALMIRANTE BROWN S.A."
+    }
+  ],
+  "direccion": "14 de Julio 4100",
+  "localidad": "LANUS",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.14.2"
+},
+{
+  "idc": "215",
+  "empresa": [
+    {
+      "ide": "86",
+      "razonSocial": "TRANSPORTES 270 S.A."
+    },
+    {
+      "ide": "87",
+      "razonSocial": "TRANSPORTES ALMIRANTE BROWN S.A."
+    },
+    {
+      "ide": "109",
+      "razonSocial": "EMPRESA CINCO DE AGOSTO S.R.L."
+    },
+    {
+      "ide": "174",
+      "razonSocial": "EL URBANO S.R.L."
+    }
+  ],
+  "direccion": "Av. Donato Álvarez y Jorge Santiago Bynnon 6561",
+  "localidad": "SAN JOSE",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.15.2"
+},
+{
+  "idc": "217",
+  "empresa": [
+    {
+      "ide": "64",
+      "razonSocial": "MICRO OMNIBUS SUR S.A.C."
+    }
+  ],
+  "direccion": "Araujo 3732",
+  "localidad": "CLAYPOLE",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.17.2"
+},
+{
+  "idc": "219",
+  "empresa": [
+    {
+      "ide": "86",
+      "razonSocial": "TRANSPORTES 270 S.A."
+    }
+  ],
+  "direccion": "Remedios de Escalada de San Martín 2366",
+  "localidad": "VALENTIN ALSINA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.19.2"
+},
+{
+  "idc": "220",
+  "empresa": [
+    {
+      "ide": "74",
+      "razonSocial": "LA CABAÑA S.A."
+    }
+  ],
+  "direccion": "Ing. Marconi y Polledo",
+  "localidad": "ISIDRO CASANOVA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.20.2"
+},
+{
+  "idc": "221",
+  "empresa": [
+    {
+      "ide": "66",
+      "razonSocial": "GRUPO LINEA 179 S.A."
+    }
+  ],
+  "direccion": "Amancio Alcorta 3615",
+  "localidad": "CABA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.21.2"
+},
+{
+  "idc": "222",
+  "empresa": [
+    {
+      "ide": "77",
+      "razonSocial": "SARGENTO CABRAL S.A.T."
+    },
+    {
+      "ide": "172",
+      "razonSocial": "COMPAÑIA DE TRANSPORTE VECINAL S.A."
+    }
+  ],
+  "direccion": "Ing. Marconi 845",
+  "localidad": "EL PALOMAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.22.2"
+},
+{
+  "idc": "223",
+  "empresa": [
+    {
+      "ide": "60",
+      "razonSocial": "TRANSPORTE IDEAL SAN JUSTO S.A."
+    },
+    {
+      "ide": "61",
+      "razonSocial": "BUS DEL OESTE S.A."
+    },
+    {
+      "ide": "78",
+      "razonSocial": "D.U.V.I."
+    }
+  ],
+  "direccion": "Guanahani 420",
+  "localidad": "CABA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.23.2"
+},
+{
+  "idc": "224",
+  "empresa": [
+    {
+      "ide": "90",
+      "razonSocial": "TRANSPORTES 1º SEPTIEMBRE S.A."
+    }
+  ],
+  "direccion": "Sivori 5121",
+  "localidad": "MUNRO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.24.2"
+},
+{
+  "idc": "227",
+  "empresa": [
+    {
+      "ide": "445",
+      "razonSocial": "MUNICIPALIDAD DE MERCEDES"
+    }
+  ],
+  "direccion": "Calle 2 Italia y calle 7",
+  "localidad": "MERCEDES",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.27.2"
+},
+{
+  "idc": "228",
+  "empresa": [
+    {
+      "ide": "93",
+      "razonSocial": "TRANSPORTES SOL DE MAYO C.I.S.A."
+    }
+  ],
+  "direccion": "Díaz Velez 1841",
+  "localidad": "LOMAS DE MIRADOR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.28.2"
+},
+{
+  "idc": "229",
+  "empresa": [
+    {
+      "ide": "59",
+      "razonSocial": "SOCIEDAD ANONIMA EXPRESO SUDOESTE"
+    }
+  ],
+  "direccion": "Bergamini 755",
+  "localidad": "CIUDADELA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.29.2"
+},
+{
+  "idc": "230",
+  "empresa": [
+    {
+      "ide": "59",
+      "razonSocial": "SOCIEDAD ANONIMA EXPRESO SUDOESTE"
+    },
+    {
+      "ide": "62",
+      "razonSocial": "EXPRESO QUILMES S.A."
+    }
+  ],
+  "direccion": "Otamendi 1683",
+  "localidad": "QUILMES",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.30.2"
+},
+{
+  "idc": "232",
+  "empresa": [
+    {
+      "ide": "75",
+      "razonSocial": "COMPAÑIA MICROOMNIBUS LA COLORADA SACI"
+    }
+  ],
+  "direccion": "Av. Guillermo Hudson 1350",
+  "localidad": "ZEBALLOS",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.32.2"
+},
+{
+  "idc": "233",
+  "empresa": [
+    {
+      "ide": "58",
+      "razonSocial": "LINEA 213 S.A. DE TRANSPORTE"
+    },
+    {
+      "ide": "92",
+      "razonSocial": "TRANSPORTES LINEA 123 S.A.C.I."
+    }
+  ],
+  "direccion": "Gral. Victorica 361",
+  "localidad": "EL PALOMAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.33.2"
+},
+{
+  "idc": "234",
+  "empresa": [
+    {
+      "ide": "58",
+      "razonSocial": "LINEA 213 S.A. DE TRANSPORTE"
+    }
+  ],
+  "direccion": "Irala 715",
+  "localidad": "CABA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.34.2"
+},
+{
+  "idc": "235",
+  "empresa": [
+    {
+      "ide": "58",
+      "razonSocial": "LINEA 213 S.A. DE TRANSPORTE"
+    }
+  ],
+  "direccion": "Av. José Altube 3530",
+  "localidad": "JOSE C. PAZ",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.35.2"
+},
+{
+  "idc": "237",
+  "empresa": [
+    {
+      "ide": "76",
+      "razonSocial": "LA VECINAL DE LA MATANZA S.A.C.I. DE MICROOMNIBUS"
+    }
+  ],
+  "direccion": "Senguel 5950 - Ruta 21 - Km29",
+  "localidad": "GONZALEZ CATAN",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.37.2"
+},
+{
+  "idc": "238",
+  "empresa": [
+    {
+      "ide": "65",
+      "razonSocial": "EXPRESO GENERAL SARMIENTO S.A."
+    },
+    {
+      "ide": "77",
+      "razonSocial": "SARGENTO CABRAL S.A.T."
+    },
+    {
+      "ide": "150",
+      "razonSocial": "PILAR BUS S.A."
+    }
+  ],
+  "direccion": "Elías Galván y Ruta 8",
+  "localidad": "JOSE C. PAZ",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.38.2"
+},
+{
+  "idc": "243",
+  "empresa": [
+    {
+      "ide": "77",
+      "razonSocial": "SARGENTO CABRAL S.A.T."
+    }
+  ],
+  "direccion": "Héctor Arregui 2342",
+  "localidad": "JOSE C. PAZ",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.43.2"
+},
+{
+  "idc": "250",
+  "empresa": [
+    {
+      "ide": "542",
+      "razonSocial": "MOVI"
+    }
+  ],
+  "direccion": "Av. Rivarola 6750",
+  "localidad": "ROSARIO",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.194"
+},
+{
+  "idc": "251",
+  "empresa": [
+    {
+      "ide": "542",
+      "razonSocial": "MOVI"
+    }
+  ],
+  "direccion": "Provincias Unidas 2930",
+  "localidad": "ROSARIO",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.146"
+},
+{
+  "idc": "252",
+  "empresa": [
+    {
+      "ide": "542",
+      "razonSocial": "MOVI"
+    }
+  ],
+  "direccion": "Brasil 1036",
+  "localidad": "ROSARIO",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.162"
+},
+{
+  "idc": "253",
+  "empresa": [
+    {
+      "ide": "150",
+      "razonSocial": "PILAR BUS S.A."
+    }
+  ],
+  "direccion": "Ruta Provincial 24 Casi Ruta Provincial 25",
+  "localidad": "MORENO / Stefani",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.53.2"
+},
+{
+  "idc": "254",
+  "empresa": [
+    {
+      "ide": "542",
+      "razonSocial": "MOVI"
+    }
+  ],
+  "direccion": "Provincias Unidas 2975",
+  "localidad": "ROSARIO",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.178"
+},
+{
+  "idc": "255",
+  "empresa": [
+    {
+      "ide": "542",
+      "razonSocial": "MOVI"
+    }
+  ],
+  "direccion": "República del Salvador 2976",
+  "localidad": "ROSARIO",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.169.18"
+},
+{
+  "idc": "258",
+  "empresa": [
+    {
+      "ide": "89",
+      "razonSocial": "EMP.DE TRANSP.MICROOMN.SAENZ PEÑA S.R.L."
+    }
+  ],
+  "direccion": "Ruta de la tradición 7981 (camino de cintura)",
+  "localidad": "ESTEBAN ECHEVERRIA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.58.2"
+},
+{
+  "idc": "262",
+  "empresa": [
+    {
+      "ide": "8",
+      "razonSocial": "M.O.D.O. S.A. DE TRANSPORTE AUTOMOTOR"
+    },
+    {
+      "ide": "9",
+      "razonSocial": "LA NUEVA METROPOL S.A.T.A.C.I."
+    }
+  ],
+  "direccion": "Santo Domingo 3300 PB",
+  "localidad": "CABA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.62.2"
+},
+{
+  "idc": "263",
+  "empresa": [
+    {
+      "ide": "8",
+      "razonSocial": "M.O.D.O. S.A. DE TRANSPORTE AUTOMOTOR"
+    },
+    {
+      "ide": "9",
+      "razonSocial": "LA NUEVA METROPOL S.A.T.A.C.I."
+    }
+  ],
+  "direccion": "Av Caseros 1045",
+  "localidad": "CABA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.23.63.2"
+},
+{
+  "idc": "301",
+  "empresa": [
+    {
+      "ide": "63",
+      "razonSocial": "EL NUEVO HALCON S.A."
+    }
+  ],
+  "direccion": "12 de Octubre 3610",
+  "localidad": "QUILMES",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.0.2"
+},
+{
+  "idc": "302",
+  "empresa": [
+    {
+      "ide": "72",
+      "razonSocial": "MICRO OMNIBUS QUILMES S.A.C.I. Y F."
+    }
+  ],
+  "direccion": "Rigolleau y Gral. Belgrano",
+  "localidad": "BERAZATEGUI",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.8.2"
+},
+{
+  "idc": "303",
+  "empresa": [
+    {
+      "ide": "72",
+      "razonSocial": "MICRO OMNIBUS QUILMES S.A.C.I. Y F."
+    }
+  ],
+  "direccion": "Calle 106 n° 1612",
+  "localidad": "BERAZATEGUI",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.16.2"
+},
+{
+  "idc": "304",
+  "empresa": [
+    {
+      "ide": "124",
+      "razonSocial": "EXPRESO NUEVE DE JULIO S.A."
+    }
+  ],
+  "direccion": "Av. Tomas Flores 2319",
+  "localidad": "BERNAL",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.24.2"
+},
+{
+  "idc": "305",
+  "empresa": [
+    {
+      "ide": "144",
+      "razonSocial": "MICRO OMNIBUS O´HIGGINS S.A.T."
+    }
+  ],
+  "direccion": "Rangugni 4182",
+  "localidad": "Remedios de Escalada",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.32.2"
+},
+{
+  "idc": "306",
+  "empresa": [
+    {
+      "ide": "141",
+      "razonSocial": "MICRO OMNIBUS GENERAL SAN MARTIN S.A.C."
+    }
+  ],
+  "direccion": "Calle Manuel Estrada al 10200 (limites en la calle Yatay , El camino del Buen Ayre)",
+  "localidad": "JOSE LEON SUAREZ",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.104.2"
+},
+{
+  "idc": "307",
+  "empresa": [
+    {
+      "ide": "98",
+      "razonSocial": "COMPAÑIA LA ISLEÑA S.R.L."
+    }
+  ],
+  "direccion": "Rìo Pilcomayo 395",
+  "localidad": "LOMA HERMOSA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.96.2"
+},
+{
+  "idc": "308",
+  "empresa": [
+    {
+      "ide": "141",
+      "razonSocial": "MICRO OMNIBUS GENERAL SAN MARTIN S.A.C."
+    }
+  ],
+  "direccion": "Zorsal 1275",
+  "localidad": "JOSE LEON SUAREZ",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.112.2"
+},
+{
+  "idc": "309",
+  "empresa": [
+    {
+      "ide": "142",
+      "razonSocial": "MICRO OMNIBUS GRAL. PACHECO S.R.L."
+    }
+  ],
+  "direccion": "Colombia 1490, (Colombia y 25 de Mayo)",
+  "localidad": "EL TALAR DE PACHECO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.120.2"
+},
+{
+  "idc": "310",
+  "empresa": [
+    {
+      "ide": "161",
+      "razonSocial": "TRANSPORTES LA PERLITA S.A."
+    }
+  ],
+  "direccion": "Piovano 3553",
+  "localidad": "MORENO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.144.2"
+},
+{
+  "idc": "311",
+  "empresa": [
+    {
+      "ide": "161",
+      "razonSocial": "TRANSPORTES LA PERLITA S.A."
+    }
+  ],
+  "direccion": "Alvarez Thomas 266 (H. Yrigoyen)",
+  "localidad": "MORENO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.136.2"
+},
+{
+  "idc": "312",
+  "empresa": [
+    {
+      "ide": "114",
+      "razonSocial": "EMPRESA DE TRANSPORTES EL LITORAL S.A."
+    },
+    {
+      "ide": "125",
+      "razonSocial": "EXPRESO PARQUE EL LUCERO S.A. DE TRANSPORTES"
+    },
+    {
+      "ide": "146",
+      "razonSocial": "MICRO OMNIBUS TIGRE S.A."
+    },
+    {
+      "ide": "148",
+      "razonSocial": "MICRO OMNIBUS TIGRE S.A. UTENOR LINEA 723 - Ex El Recreo"
+    },
+    {
+      "ide": "183",
+      "razonSocial": "LA PRIMERA DE MALVINAS S.A."
+    },
+    {
+      "ide": "212",
+      "razonSocial": "UTENOR LINEA 722"
+    }
+  ],
+  "direccion": "San Martín 923",
+  "localidad": "DON TORCUATO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.56.2"
+},
+{
+  "idc": "313",
+  "empresa": [
+    {
+      "ide": "114",
+      "razonSocial": "EMPRESA DE TRANSPORTES EL LITORAL S.A."
+    },
+    {
+      "ide": "125",
+      "razonSocial": "EXPRESO PARQUE EL LUCERO S.A. DE TRANSPORTES"
+    },
+    {
+      "ide": "146",
+      "razonSocial": "MICRO OMNIBUS TIGRE S.A."
+    },
+    {
+      "ide": "148",
+      "razonSocial": "MICRO OMNIBUS TIGRE S.A. UTENOR LINEA 723 - Ex El Recreo"
+    },
+    {
+      "ide": "183",
+      "razonSocial": "LA PRIMERA DE MALVINAS S.A."
+    },
+    {
+      "ide": "212",
+      "razonSocial": "UTENOR LINEA 722"
+    }
+  ],
+  "direccion": "Hipólito Yrigoyen 2545",
+  "localidad": "EL TALAR DE PACHECO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.72.2"
+},
+{
+  "idc": "314",
+  "empresa": [
+    {
+      "ide": "114",
+      "razonSocial": "EMPRESA DE TRANSPORTES EL LITORAL S.A."
+    },
+    {
+      "ide": "125",
+      "razonSocial": "EXPRESO PARQUE EL LUCERO S.A. DE TRANSPORTES"
+    },
+    {
+      "ide": "146",
+      "razonSocial": "MICRO OMNIBUS TIGRE S.A."
+    },
+    {
+      "ide": "148",
+      "razonSocial": "MICRO OMNIBUS TIGRE S.A. UTENOR LINEA 723 - Ex El Recreo"
+    },
+    {
+      "ide": "183",
+      "razonSocial": "LA PRIMERA DE MALVINAS S.A."
+    },
+    {
+      "ide": "212",
+      "razonSocial": "UTENOR LINEA 722"
+    }
+  ],
+  "direccion": "Av. Croacia 1800",
+  "localidad": "JOSE C. PAZ",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.64.2"
+},
+{
+  "idc": "315",
+  "empresa": [
+    {
+      "ide": "114",
+      "razonSocial": "EMPRESA DE TRANSPORTES EL LITORAL S.A."
+    },
+    {
+      "ide": "125",
+      "razonSocial": "EXPRESO PARQUE EL LUCERO S.A. DE TRANSPORTES"
+    },
+    {
+      "ide": "146",
+      "razonSocial": "MICRO OMNIBUS TIGRE S.A."
+    },
+    {
+      "ide": "148",
+      "razonSocial": "MICRO OMNIBUS TIGRE S.A. UTENOR LINEA 723 - Ex El Recreo"
+    },
+    {
+      "ide": "183",
+      "razonSocial": "LA PRIMERA DE MALVINAS S.A."
+    },
+    {
+      "ide": "212",
+      "razonSocial": "UTENOR LINEA 722"
+    }
+  ],
+  "direccion": "Colombia y 25 de Mayo",
+  "localidad": "EL TALAR DE PACHECO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.46.2"
+},
+{
+  "idc": "316",
+  "empresa": [
+    {
+      "ide": "114",
+      "razonSocial": "EMPRESA DE TRANSPORTES EL LITORAL S.A."
+    },
+    {
+      "ide": "125",
+      "razonSocial": "EXPRESO PARQUE EL LUCERO S.A. DE TRANSPORTES"
+    },
+    {
+      "ide": "146",
+      "razonSocial": "MICRO OMNIBUS TIGRE S.A."
+    },
+    {
+      "ide": "148",
+      "razonSocial": "MICRO OMNIBUS TIGRE S.A. UTENOR LINEA 723 - Ex El Recreo"
+    },
+    {
+      "ide": "183",
+      "razonSocial": "LA PRIMERA DE MALVINAS S.A."
+    },
+    {
+      "ide": "212",
+      "razonSocial": "UTENOR LINEA 722"
+    }
+  ],
+  "direccion": "Av. Perú 181",
+  "localidad": "ZARATE",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.88.2"
+},
+{
+  "idc": "317",
+  "empresa": [
+    {
+      "ide": "77",
+      "razonSocial": "SARGENTO CABRAL S.A.T."
+    },
+    {
+      "ide": "135",
+      "razonSocial": "LIBERTADOR SAN MARTIN S.A.T."
+    },
+    {
+      "ide": "324",
+      "razonSocial": "UTE-503"
+    }
+  ],
+  "direccion": "Av. Dr Ricardo Balbin (Ruta 200 Km 34.5) entre Albenis y Murature",
+  "localidad": "MERLO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.80.2"
+},
+{
+  "idc": "319",
+  "empresa": [
+    {
+      "ide": "138",
+      "razonSocial": "LINEA SESENTA S.A."
+    }
+  ],
+  "direccion": "Larrea 68 (Av. San Martin, Entrada a Barrio Parque el Cazador)",
+  "localidad": "ESCOBAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.92.2"
+},
+{
+  "idc": "320",
+  "empresa": [
+    {
+      "ide": "151",
+      "razonSocial": "RUTA BUS S.A."
+    }
+  ],
+  "direccion": "Medanos 1629",
+  "localidad": "PILAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.148.2"
+},
+{
+  "idc": "321",
+  "empresa": [
+    {
+      "ide": "468",
+      "razonSocial": "Nuevo Bus de Olavarria SRL"
+    }
+  ],
+  "direccion": "Paseo 129 y Av. 12",
+  "localidad": "VILLA GESELL",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.82"
+},
+{
+  "idc": "324",
+  "empresa": [
+    {
+      "ide": "195",
+      "razonSocial": "LA PRIMERA DE LA ESCONDIDA SRL"
+    }
+  ],
+  "direccion": "Av. Toro 609 y Lamadrid",
+  "localidad": "PDT. DERQUI - PILAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.158.2"
+},
+{
+  "idc": "325",
+  "empresa": [
+    {
+      "ide": "249",
+      "razonSocial": "Azul SATA"
+    },
+    {
+      "ide": "300",
+      "razonSocial": "9 de Julio S.R.L."
+    },
+    {
+      "ide": "301",
+      "razonSocial": "América TA S.R.L."
+    },
+    {
+      "ide": "302",
+      "razonSocial": "La Continental TA S.R.L."
+    },
+    {
+      "ide": "379",
+      "razonSocial": "AMERICA TRANSPORTE AUTOMOTOR S.R.L. - AZUL S.A. T."
+    },
+    {
+      "ide": "543",
+      "razonSocial": "ROSARIO BUS SA"
+    }
+  ],
+  "direccion": "Silvestre Begnis y Camino viejo a San Lorenzo s/n - 2152",
+  "localidad": "GRANADERO BAIGORRIA",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.82"
+},
+{
+  "idc": "326",
+  "empresa": [
+    {
+      "ide": "249",
+      "razonSocial": "Azul SATA"
+    },
+    {
+      "ide": "300",
+      "razonSocial": "9 de Julio S.R.L."
+    },
+    {
+      "ide": "301",
+      "razonSocial": "América TA S.R.L."
+    },
+    {
+      "ide": "302",
+      "razonSocial": "La Continental TA S.R.L."
+    },
+    {
+      "ide": "364",
+      "razonSocial": "AMERICA TRANSPORTE AUTOMOTOR SRL"
+    }
+  ],
+  "direccion": "Ruta Provincial nº 21 5880 – 2919",
+  "localidad": "VILLA CONSTITUCION",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.2"
+},
+{
+  "idc": "327",
+  "empresa": [
+    {
+      "ide": "161",
+      "razonSocial": "TRANSPORTES LA PERLITA S.A."
+    }
+  ],
+  "direccion": "Puerto Constanza y Puerto Carolina",
+  "localidad": "GRAL. RODRIGUEZ",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.160.2"
+},
+{
+  "idc": "328",
+  "empresa": [
+    {
+      "ide": "608",
+      "razonSocial": "Crucero del Sur Agrupación"
+    }
+  ],
+  "direccion": "-26.194510,-58.235689",
+  "localidad": "CAPITAL",
+  "provincia": "FORMOSA",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.98"
+},
+{
+  "idc": "329",
+  "empresa": [
+    {
+      "ide": "283",
+      "razonSocial": "AUTOBUSES SANTA FE S.R.L."
+    },
+    {
+      "ide": "287",
+      "razonSocial": "Recreo SRL"
+    },
+    {
+      "ide": "307",
+      "razonSocial": "Recreo SRL"
+    }
+  ],
+  "direccion": "Ignacio Crespo 651",
+  "localidad": "RECREO",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.98"
+},
+{
+  "idc": "331",
+  "empresa": [
+    {
+      "ide": "377",
+      "razonSocial": "ANGUS CATERING S.R.L."
+    }
+  ],
+  "direccion": "Domingo Faustino Sarmiento 2760",
+  "localidad": "RIO GRANDE",
+  "provincia": "TIERRA DEL FUEGO",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.34"
+},
+{
+  "idc": "332",
+  "empresa": [
+    {
+      "ide": "389",
+      "razonSocial": "USHUAIA INTEGRAL SOCIEDAD DEL ESTADO"
+    }
+  ],
+  "direccion": "Heroes de Malvinas 4985",
+  "localidad": "USHUAIA",
+  "provincia": "TIERRA DEL FUEGO",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.18"
+},
+{
+  "idc": "334",
+  "empresa": [
+    {
+      "ide": "501",
+      "razonSocial": "ENTE MUNICIPAL DE SERVICIOS URBANOS (EMSU)"
+    }
+  ],
+  "direccion": "Camino interno zona industrial y Ricardo Balbín",
+  "localidad": "SANTA ROSA",
+  "provincia": "LA PAMPA",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.66"
+}, {
+  "idc": "335",
+  "empresa": [
+    {
+      "ide": "244",
+      "razonSocial": "EMPRESA KO KO"
+    },
+    {
+      "ide": "557",
+      "razonSocial": "KO KO"
+    },
+    {
+      "ide": "558",
+      "razonSocial": "TIGRE IGUAZÚ"
+    }
+  ],
+  "direccion": "Ruta Nacional 22 esq Estado de Israel",
+  "localidad": "CIPOLLETTI",
+  "provincia": "RIO NEGRO",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.98"
+},
+{
+  "idc": "336",
+  "empresa": [
+    {
+      "ide": "244",
+      "razonSocial": "EMPRESA KO KO"
+    }
+  ],
+  "direccion": "Orazi Nro. 340",
+  "localidad": "VILLA REGINA",
+  "provincia": "RIO NEGRO",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.114"
+},
+{
+  "idc": "337",
+  "empresa": [
+    {
+      "ide": "245",
+      "razonSocial": "EMPRESA PEHUENCHE"
+    },
+    {
+      "ide": "401",
+      "razonSocial": "EMPRESA PEHUENCHE"
+    }
+  ],
+  "direccion": "Calle Fortín 1ª División y Lisandro de la Torre",
+  "localidad": "CIPOLLETTI",
+  "provincia": "RIO NEGRO",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.130"
+},
+{
+  "idc": "338",
+  "empresa": [
+    {
+      "ide": "250",
+      "razonSocial": "Empresa Mayo SRL"
+    }
+  ],
+  "direccion": "Mendoza 365 sur (5423)",
+  "localidad": "RAWSON",
+  "provincia": "SAN JUAN",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.146"
+},
+{
+  "idc": "339",
+  "empresa": [
+    {
+      "ide": "251",
+      "razonSocial": "Transporte de Pasajeros El Triunfo S.A."
+    },
+    {
+      "ide": "256",
+      "razonSocial": "Transporte Libertador SRL"
+    }
+  ],
+  "direccion": "9 de Julio 1024 oeste (5400)",
+  "localidad": "CAPITAL",
+  "provincia": "SAN JUAN",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.162"
+},
+{
+  "idc": "340",
+  "empresa": [
+    {
+      "ide": "252",
+      "razonSocial": "Transporte de pasajeros ALTO DE SIERRA SRL"
+    },
+    {
+      "ide": "257",
+      "razonSocial": "Nuevo Sur SRL"
+    },
+    {
+      "ide": "514",
+      "razonSocial": "Autotransporte Valle del Sol SRL"
+    }
+  ],
+  "direccion": "Avda. Librertador Gral. San Martin 1714 este (5411)",
+  "localidad": "SANTA LUCIA",
+  "provincia": "SAN JUAN",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.178"
+},
+{
+  "idc": "342",
+  "empresa": [
+    {
+      "ide": "255",
+      "razonSocial": "Empresa Vallecito SRL"
+    }
+  ],
+  "direccion": "Laprida 964 este",
+  "localidad": "CAPITAL",
+  "provincia": "SAN JUAN",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.226"
+},
+{
+  "idc": "343",
+  "empresa": [
+    {
+      "ide": "251",
+      "razonSocial": "Transporte de Pasajeros El Triunfo S.A."
+    }
+  ],
+  "direccion": "Juan José Bustos Nº 1097 - (CP 5442)",
+  "localidad": "CAUCETE",
+  "provincia": "SAN JUAN",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.242"
+},
+{
+  "idc": "344",
+  "empresa": [
+    {
+      "ide": "254",
+      "razonSocial": "Empresa de Transportes Albardon SRL"
+    }
+  ],
+  "direccion": "Centenario Este 754",
+  "localidad": "CHIMBAS",
+  "provincia": "SAN JUAN",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.34"
+},
+{
+  "idc": "345",
+  "empresa": [
+    {
+      "ide": "416",
+      "razonSocial": "Si! Bus Empresa Sarmiento SRL - Intercordoba Sa UTE"
+    }
+  ],
+  "direccion": "Catamarca 90",
+  "localidad": "VILLA ALLENDE",
+  "provincia": "CORDOBA",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.66"
+},
+{
+  "idc": "346",
+  "empresa": [
+    {
+      "ide": "525",
+      "razonSocial": "UTE EMPRESA DE TRANSPORTE DE PASAJEROS LA MARINA S.A. – LA POSITIVA S.A."
+    }
+  ],
+  "direccion": "Avda. Libertador Gral. San Martin 7002 oeste (5407)",
+  "localidad": "MARQUEZADO",
+  "provincia": "SAN JUAN",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.66"
+},
+{
+  "idc": "347",
+  "empresa": [
+    {
+      "ide": "525",
+      "razonSocial": "UTE EMPRESA DE TRANSPORTE DE PASAJEROS LA MARINA S.A. – LA POSITIVA S.A."
+    }
+  ],
+  "direccion": "Meglioli 231 sur (5425)",
+  "localidad": "RAWSON",
+  "provincia": "SAN JUAN",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.82"
+},
+{
+  "idc": "348",
+  "empresa": [
+    {
+      "ide": "287",
+      "razonSocial": "Recreo SRL"
+    },
+    {
+      "ide": "283",
+      "razonSocial": "AUTOBUSES SANTA FE S.R.L."
+    },
+    {
+      "ide": "307",
+      "razonSocial": "Recreo SRL"
+    }
+  ],
+  "direccion": "Aristobulo del Valle 8301",
+  "localidad": "CAPITAL",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.114"
+},
+{
+  "idc": "349",
+  "empresa": [
+    {
+      "ide": "255",
+      "razonSocial": "Empresa Vallecito SRL"
+    }
+  ],
+  "direccion": "Pres. Perón y Rivadavia",
+  "localidad": "SAN JOSÉ DE JÁCAL",
+  "provincia": "SAN JUAN",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.114"
+},
+{
+  "idc": "350",
+  "empresa": [
+    {
+      "ide": "306",
+      "razonSocial": "La Continental TPA S.A."
+    }
+  ],
+  "direccion": "Avda. Las Baleares y EEUU de Mexico",
+  "localidad": "SANTO TOME",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.146"
+},
+{
+  "idc": "351",
+  "empresa": [
+    {
+      "ide": "306",
+      "razonSocial": "La Continental TPA S.A."
+    }
+  ],
+  "direccion": "Ruta Prov. Nº1 KM 11.5",
+  "localidad": "CAPITAL",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.162"
+},
+{
+  "idc": "352",
+  "empresa": [
+    {
+      "ide": "286",
+      "razonSocial": "ERSA"
+    }
+  ],
+  "direccion": "Cnel Loza 7740 (Cnel Loza y Circunvalacion)",
+  "localidad": "CAPITAL",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.178"
+},
+{
+  "idc": "353",
+  "empresa": [
+    {
+      "ide": "249",
+      "razonSocial": "Azul SATA"
+    },
+    {
+      "ide": "300",
+      "razonSocial": "9 de Julio S.R.L."
+    },
+    {
+      "ide": "301",
+      "razonSocial": "América TA S.R.L."
+    },
+    {
+      "ide": "302",
+      "razonSocial": "La Continental TA S.R.L."
+    },
+    {
+      "ide": "379",
+      "razonSocial": "AMERICA TRANSPORTE AUTOMOTOR S.R.L. - AZUL S.A. T."
+    },
+    {
+      "ide": "543",
+      "razonSocial": "ROSARIO BUS SA"
+    }
+  ],
+  "direccion": "25 de Mayo y Temporelli",
+  "localidad": "VILLA GDOR. GÁLVEZ",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.194"
+},
+{
+  "idc": "354",
+  "empresa": [
+    {
+      "ide": "249",
+      "razonSocial": "Azul SATA"
+    },
+    {
+      "ide": "300",
+      "razonSocial": "9 de Julio S.R.L."
+    },
+    {
+      "ide": "301",
+      "razonSocial": "América TA S.R.L."
+    },
+    {
+      "ide": "302",
+      "razonSocial": "La Continental TA S.R.L."
+    }
+  ],
+  "direccion": "Córdoba y Alberdi 251",
+  "localidad": "PUERTO SAN MARTÍN",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.210"
+},
+{
+  "idc": "355",
+  "empresa": [
+    {
+      "ide": "292",
+      "razonSocial": "ERSA"
+    },
+    {
+      "ide": "330",
+      "razonSocial": "Transporte San Lorenzo S.A. UT"
+    },
+    {
+      "ide": "411",
+      "razonSocial": "ERSA URBANO S.A"
+    }
+  ],
+  "direccion": "J. R Vidal 4100",
+  "localidad": "CAPITAL",
+  "provincia": "CORRIENTES",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.226"
+},
+{
+  "idc": "356",
+  "empresa": [
+    {
+      "ide": "339",
+      "razonSocial": "Miramar Estrella U.T"
+    }
+  ],
+  "direccion": "Cruz del Eje y Jose Hernandez",
+  "localidad": "CAPITAL",
+  "provincia": "CORRIENTES",
+  "zona": "NACIONAL",
+  "ip": "172.18.163.242"
+},
+{
+  "idc": "357",
+  "empresa": [
+    {
+      "ide": "98",
+      "razonSocial": "COMPAÑIA LA ISLEÑA S.R.L."
+    }
+  ],
+  "direccion": "De Benedetti y Camino del buen Aire (Calle 93 n° 8698)",
+  "localidad": "JOSE LEON SUAREZ / Lanzone",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.164.2"
+},
+{
+  "idc": "358",
+  "empresa": [
+    {
+      "ide": "82",
+      "razonSocial": "MICROOMNIBUS SAAVEDRA S.A.T.A.C.I."
+    }
+  ],
+  "direccion": "Av. Bella Vista 4940",
+  "localidad": "LIBERTAD, BUENOS AIRES",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.164.50"
+},
+{
+  "idc": "359",
+  "empresa": [
+    {
+      "ide": "77",
+      "razonSocial": "SARGENTO CABRAL S.A.T."
+    },
+    {
+      "ide": "135",
+      "razonSocial": "LIBERTADOR SAN MARTIN S.A.T."
+    }
+  ],
+  "direccion": "Dr Marco Paz 4060 (ex Ruta 200) Km 50 entre las calles Balbuena y Ferrari",
+  "localidad": "MARCO PAZ",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.168.226"
+},
+{
+  "idc": "360",
+  "empresa": [
+    {
+      "ide": "332",
+      "razonSocial": "Micro Omnibus Nueva Pompeya S.R.L."
+    }
+  ],
+  "direccion": "AVDA. 98 Y CALLE 31 SECTOR INSDUSTRIAL",
+  "localidad": "NECOCHEA",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.98"
+},
+{
+  "idc": "361",
+  "empresa": [
+    {
+      "ide": "333",
+      "razonSocial": "Compañía de Transporte Necochea S.A."
+    }
+  ],
+  "direccion": "Calle 87 N° 4250",
+  "localidad": "NECOCHEA",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.114"
+},
+{
+  "idc": "362",
+  "empresa": [
+    {
+      "ide": "334",
+      "razonSocial": "FRANCISCO BUIATTI E HIJOS S.A."
+    },
+    {
+      "ide": "335",
+      "razonSocial": "HUGO A. PFLUGER"
+    },
+    {
+      "ide": "336",
+      "razonSocial": "LINEAS DELTA ARGENTINO S.R.L."
+    },
+    {
+      "ide": "337",
+      "razonSocial": "EMPRESA EL LEON S.R.L."
+    },
+    {
+      "ide": "338",
+      "razonSocial": "INTERISLEÑA S.A.C.I."
+    }
+  ],
+  "direccion": "Bartolomé Mitre N° 305, entre las calle Italia y Morales",
+  "localidad": "TIGRE",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.82"
+},
+{
+  "idc": "363",
+  "empresa": [
+    {
+      "ide": "446",
+      "razonSocial": "TRANSPORTE 8 DE OCTUBRE S.A."
+    }
+  ],
+  "direccion": "Rawson de Dellepiane 185, esq Sgto Cabral",
+  "localidad": "JUNIN",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.34"
+},
+{
+  "idc": "365",
+  "empresa": [
+    {
+      "ide": "271",
+      "razonSocial": "Autotransportes Iselin SA"
+    }
+  ],
+  "direccion": "Pichincha 150",
+  "localidad": "SAN RAFAEL",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.98"
+},
+{
+  "idc": "367",
+  "empresa": [
+    {
+      "ide": "356",
+      "razonSocial": "Transporte Urbano Corpico"
+    }
+  ],
+  "direccion": "Calle 11 (España) Nº 341",
+  "localidad": "Gral PICO",
+  "provincia": "LA PAMPA",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.130"
+},
+{
+  "idc": "368",
+  "empresa": [
+    {
+      "ide": "360",
+      "razonSocial": "Empresa Vercelli Hnos"
+    }
+  ],
+  "direccion": "Pte. Juan Domingo Perón 2425",
+  "localidad": "SAN NICOLAS",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.146"
+},
+{
+  "idc": "369",
+  "empresa": [
+    {
+      "ide": "366",
+      "razonSocial": "Amancay SRL"
+    }
+  ],
+  "direccion": "Vereerbrugghen 300",
+  "localidad": "BARILOCHE",
+  "provincia": "RIO NEGRO",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.162"
+},
+{
+  "idc": "370",
+  "empresa": [
+    {
+      "ide": "335",
+      "razonSocial": "Empresa Pfluger"
+    }
+  ],
+  "direccion": "BDO DE IRIGOYEN 475 - ESCOBAR (S34 14.845 W58 43.803)",
+  "localidad": "ESCOBAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.179"
+},
+{
+  "idc": "371",
+  "empresa": [
+    {
+      "ide": "368",
+      "razonSocial": "Ataco Norte SA"
+    },
+    {
+      "ide": "369",
+      "razonSocial": "Ataco-Navarro UTE"
+    },
+    {
+      "ide": "387",
+      "razonSocial": "Navarro UTE"
+    },
+    {
+      "ide": "398",
+      "razonSocial": "ATACO NORTE SACI"
+    }
+  ],
+  "direccion": "Av. 25 de Mayo 2070",
+  "localidad": "RESISTENCIA",
+  "provincia": "CHACO",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.194"
+},
+{
+  "idc": "372",
+  "empresa": [
+    {
+      "ide": "561",
+      "razonSocial": "ERSA URBANO SA UNION TRANSITORIA"
+    }
+  ],
+  "direccion": "Av Soberania Nacional 3035",
+  "localidad": "RESISTENCIA",
+  "provincia": "CHACO",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.210"
+},
+{
+  "idc": "373",
+  "empresa": [
+    {
+      "ide": "560",
+      "razonSocial": "TIRO FEDERAL RESISTENCIA SRL-LA CORDIAL SRL-MICROBUS SRL U.T.E"
+    }
+  ],
+  "direccion": "Av Marconi 2280",
+  "localidad": "RESISTENCIA",
+  "provincia": "CHACO",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.226"
+},
+{
+  "idc": "374",
+  "empresa": [
+    {
+      "ide": "559",
+      "razonSocial": "SAN FERNANDO URBANOS SA"
+    }
+  ],
+  "direccion": "Av Soberania Nacional 3425",
+  "localidad": "RESISTENCIA",
+  "provincia": "CHACO",
+  "zona": "NACIONAL",
+  "ip": "172.18.164.242"
+},
+{
+  "idc": "375",
+  "empresa": [
+    {
+      "ide": "82",
+      "razonSocial": "MICROOMNIBUS SAAVEDRA S.A.T.A.C.I."
+    },
+    {
+      "ide": "430",
+      "razonSocial": "ERSA URBANO SA"
+    }
+  ],
+  "direccion": "Juan Antonio Mazza 2331 y Guayaquil",
+  "localidad": "BOULOGNE",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.166.130"
+},
+{
+  "idc": "376",
+  "empresa": [
+    {
+      "ide": "374",
+      "razonSocial": "Empresa San Roque SRL"
+    }
+  ],
+  "direccion": "Lopez y Planes 1071",
+  "localidad": "SAENZ PEÑA",
+  "provincia": "CHACO",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.2"
+},
+{
+  "idc": "377",
+  "empresa": [
+    {
+      "ide": "273",
+      "razonSocial": "Antonio Buttini e Hijos SRL"
+    }
+  ],
+  "direccion": "Corrientes 494",
+  "localidad": "SAN RAFAEL",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.226"
+},
+{
+  "idc": "378",
+  "empresa": [
+    {
+      "ide": "271",
+      "razonSocial": "Autotransportes Iselin SA"
+    }
+  ],
+  "direccion": "Balloffet 2050",
+  "localidad": "SAN RAFAEL",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.242"
+},
+{
+  "idc": "379",
+  "empresa": [
+    {
+      "ide": "249",
+      "razonSocial": "Azul SATA"
+    },
+    {
+      "ide": "300",
+      "razonSocial": "9 de Julio S.R.L."
+    },
+    {
+      "ide": "301",
+      "razonSocial": "América TA S.R.L."
+    },
+    {
+      "ide": "302",
+      "razonSocial": "La Continental TA S.R.L."
+    },
+    {
+      "ide": "379",
+      "razonSocial": "AMERICA TRANSPORTE AUTOMOTOR S.R.L. - AZUL S.A. T."
+    }
+  ],
+  "direccion": "Berutti 3340",
+  "localidad": "ROSARIO",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.114"
+},
+{
+  "idc": "380",
+  "empresa": [
+    {
+      "ide": "430",
+      "razonSocial": "ERSA URBANO SA"
+    }
+  ],
+  "direccion": "Av. Montes de Oca 2215",
+  "localidad": "CABA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.18.167.242"
+},
+{
+  "idc": "385",
+  "empresa": [
+    {
+      "ide": "376",
+      "razonSocial": "La Nueva Perla SRL"
+    }
+  ],
+  "direccion": "Av. Malvinas Argentina 950",
+  "localidad": "PERGAMINO",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.34"
+},
+{
+  "idc": "386",
+  "empresa": [
+    {
+      "ide": "497",
+      "razonSocial": "EMPRESA DE TRANSPORTES 12 DE OCTUBRE SRL"
+    }
+  ],
+  "direccion": "Chesburgo 2385",
+  "localidad": "OSTENDE-PINAMAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.50"
+},
+{
+  "idc": "387",
+  "empresa": [
+    {
+      "ide": "560",
+      "razonSocial": "TIRO FEDERAL RESISTENCIA SRL-LA CORDIAL SRL-MICROBUS SRL U.T.E"
+    }
+  ],
+  "direccion": "Ushuaia 2480",
+  "localidad": "RESISTENCIA",
+  "provincia": "CHACO",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.66"
+},
+{
+  "idc": "388",
+  "empresa": [
+    {
+      "ide": "383",
+      "razonSocial": "EXPRESO COLONIA S.A."
+    }
+  ],
+  "direccion": "RN 40 (-40.130611, -71.213846)",
+  "localidad": "SAN MARTIN DE LOS ANDES",
+  "provincia": "NEUQUEN",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.82"
+},
+{
+  "idc": "389",
+  "empresa": [
+    {
+      "ide": "385",
+      "razonSocial": "ERSA Urbano S.A."
+    },
+    {
+      "ide": "386",
+      "razonSocial": "Transporte Mariano Moreno SRL"
+    }
+  ],
+  "direccion": "Gervasio Mendez 758",
+  "localidad": "PARANA",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.18.162.194"
+},
+{
+  "idc": "390",
+  "empresa": [
+    {
+      "ide": "385",
+      "razonSocial": "ERSA Urbano S.A."
+    },
+    {
+      "ide": "386",
+      "razonSocial": "Transporte Mariano Moreno SRL"
+    }
+  ],
+  "direccion": "Martires del Gheto de Varsovia 411/441",
+  "localidad": "PARANA",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.130"
+},
+{
+  "idc": "391",
+  "empresa": [
+    {
+      "ide": "256",
+      "razonSocial": "Transporte Libertador SRL"
+    }
+  ],
+  "direccion": "Santiago del Estero 1715 (sur)",
+  "localidad": "CAPITAL",
+  "provincia": "SAN JUAN",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.114"
+},
+{
+  "idc": "392",
+  "empresa": [
+    {
+      "ide": "433",
+      "razonSocial": "Garcia Dora Luisa"
+    }
+  ],
+  "direccion": "Salto Uruguayo 235",
+  "localidad": "CONCORDIA",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.178"
+},
+{
+  "idc": "393",
+  "empresa": [
+    {
+      "ide": "404",
+      "razonSocial": "Cooperativa de Trabajo 21 de Octubre Ltda."
+    }
+  ],
+  "direccion": "Maipu 1745",
+  "localidad": "CONCORDIA",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.210"
+},
+{
+  "idc": "395",
+  "empresa": [
+    {
+      "ide": "406",
+      "razonSocial": "Cooperativa de Trabajo Nuevo Expreso Ltda."
+    }
+  ],
+  "direccion": "Cordoba 667/675",
+  "localidad": "CONCORDIA",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.242"
+},
+{
+  "idc": "396",
+  "empresa": [
+    {
+      "ide": "407",
+      "razonSocial": "Cooperativa de Trabajo Transporte Concordia Ltda."
+    }
+  ],
+  "direccion": "Las Heras 816",
+  "localidad": "CONCORDIA",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.2"
+},
+{
+  "idc": "398",
+  "empresa": [
+    {
+      "ide": "409",
+      "razonSocial": "Turismo Palmares S.R.L"
+    }
+  ],
+  "direccion": "Presidente Illia 675",
+  "localidad": "CONCORDIA",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.18.165.162"
+},
+{
+  "idc": "401",
+  "empresa": [
+    {
+      "ide": "113",
+      "razonSocial": "EMPRESA DE TRANSPORTE TRATADO DEL PILAR S.R.L."
+    }
+  ],
+  "direccion": "Honorio Pueyrredon 534 (Ruta 25)",
+  "localidad": "PILAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.1.2"
+},
+{
+  "idc": "402",
+  "empresa": [
+    {
+      "ide": "242",
+      "razonSocial": "Empresa Ceferino"
+    },
+    {
+      "ide": "321",
+      "razonSocial": "La Comarca"
+    },
+    {
+      "ide": "331",
+      "razonSocial": "Empresa Ceferino"
+    }
+  ],
+  "direccion": "José de San Martín 233",
+  "localidad": "CARMEN DE PATAGONES",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.2.2"
+},
+{
+  "idc": "403",
+  "empresa": [
+    {
+      "ide": "128",
+      "razonSocial": "EXPRESO VILLA NUEVA S.A."
+    }
+  ],
+  "direccion": "Rodolfo Lopez 3006",
+  "localidad": "QUILMES",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.3.2"
+},
+{
+  "idc": "404",
+  "empresa": [
+    {
+      "ide": "128",
+      "razonSocial": "EXPRESO VILLA NUEVA S.A."
+    }
+  ],
+  "direccion": "Rio Negro 4918 y La Guarda",
+  "localidad": "QUILMES",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.4.2"
+},
+{
+  "idc": "406",
+  "empresa": [
+    {
+      "ide": "132",
+      "razonSocial": "LA PRIMERA DE GRAND BOURG S.A.T.C.I."
+    }
+  ],
+  "direccion": "Tte. Gral. Pablo Ricchieri 6800",
+  "localidad": "MORENO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.6.2"
+},
+{
+  "idc": "407",
+  "empresa": [
+    {
+      "ide": "132",
+      "razonSocial": "LA PRIMERA DE GRAND BOURG S.A.T.C.I."
+    }
+  ],
+  "direccion": "Monseñor Antonio Blois 1865",
+  "localidad": "SAN MIGUEL",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.7.2"
+},
+{
+  "idc": "408",
+  "empresa": [
+    {
+      "ide": "315",
+      "razonSocial": "Santa Ana S.R.L."
+    },
+    {
+      "ide": "343",
+      "razonSocial": "Cooperativa de Trabajo Transporte Automotor de Pasajeros El Salvador LTDA"
+    }
+  ],
+  "direccion": "Pellegrini 950",
+  "localidad": "SAN SALVADOR DE JUJUY",
+  "provincia": "JUJUY",
+  "zona": "NACIONAL",
+  "ip": "172.30.8.2"
+},
+{
+  "idc": "409",
+  "empresa": [
+    {
+      "ide": "342",
+      "razonSocial": "Cooperativa de Trabajo Unión Bus Limitada"
+    }
+  ],
+  "direccion": "Ruta Nacional 9 KM 1684",
+  "localidad": "B° Alto Comedero",
+  "provincia": "JUJUY",
+  "zona": "NACIONAL",
+  "ip": "172.30.9.2"
+},
+{
+  "idc": "410",
+  "empresa": [
+    {
+      "ide": "149",
+      "razonSocial": "NUEVO IDEAL S.A."
+    }
+  ],
+  "direccion": "Av. Brig. Gral. Juan Manuel de Rosas 25350 (Ruta 3, km 42)",
+  "localidad": "VIRREY DEL PINO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.10.2"
+},
+{
+  "idc": "412",
+  "empresa": [
+    {
+      "ide": "119",
+      "razonSocial": "EMPRESA MONTERREY S.R.L."
+    }
+  ],
+  "direccion": "Jujuy 2054",
+  "localidad": "PDT. DERQUI - PILAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.12.2"
+},
+{
+  "idc": "413",
+  "empresa": [
+    {
+      "ide": "448",
+      "razonSocial": "TRANSPORTE SAPEM"
+    }
+  ],
+  "direccion": "Ruta 12 km 83,5 (Nueva Ruta RP 6)",
+  "localidad": "ZARATE",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.0.178"
+},
+{
+  "idc": "414",
+  "empresa": [
+    {
+      "ide": "101",
+      "razonSocial": "COMPAÑIA NOROESTE S.A.T."
+    }
+  ],
+  "direccion": "Juan B. Justo 1994",
+  "localidad": "SAN FERNANDO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.14.2"
+},
+{
+  "idc": "415",
+  "empresa": [
+    {
+      "ide": "101",
+      "razonSocial": "COMPAÑIA NOROESTE S.A.T."
+    }
+  ],
+  "direccion": "Granaderos 147",
+  "localidad": "Ciudadela",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.15.2"
+},
+{
+  "idc": "416",
+  "empresa": [
+    {
+      "ide": "316",
+      "razonSocial": "El Urbano S.R.L."
+    },
+    {
+      "ide": "341",
+      "razonSocial": "Transporte San Jorge S.A."
+    }
+  ],
+  "direccion": "Santa Ana 1552 B° Alto Comedero",
+  "localidad": "SAN SALVADOR DE JUJUY",
+  "provincia": "JUJUY",
+  "zona": "NACIONAL",
+  "ip": "172.30.16.2"
+},
+{
+  "idc": "418",
+  "empresa": [
+    {
+      "ide": "127",
+      "razonSocial": "EXPRESO VILLA GALICIA SAN JOSE S.A."
+    }
+  ],
+  "direccion": "Av Alsina 2037",
+  "localidad": "LOMAS DE ZAMORA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.18.2"
+},
+{
+  "idc": "419",
+  "empresa": [
+    {
+      "ide": "127",
+      "razonSocial": "EXPRESO VILLA GALICIA SAN JOSE S.A."
+    }
+  ],
+  "direccion": "Coronel Lynch 1980",
+  "localidad": "MONTE CHINGOLO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.19.2"
+},
+{
+  "idc": "420",
+  "empresa": [
+    {
+      "ide": "507",
+      "razonSocial": "TRANSPORTE MD SA"
+    }
+  ],
+  "direccion": "Ruta 191 y Santa Cruz",
+  "localidad": "ARRECIFES",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.0.242"
+},
+{
+  "idc": "421",
+  "empresa": [
+    {
+      "ide": "215",
+      "razonSocial": "TRANSPORTES SAN JUAN BAUTISTA S.A"
+    }
+  ],
+  "direccion": "Rigolleau y Gral. Belgrano",
+  "localidad": "BERAZATEGUI",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.21.2"
+},
+{
+  "idc": "422",
+  "empresa": [
+    {
+      "ide": "215",
+      "razonSocial": "TRANSPORTES SAN JUAN BAUTISTA S.A"
+    }
+  ],
+  "direccion": "Calle 106 n° 1612",
+  "localidad": "BERAZATEGUI",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.22.2"
+},
+{
+  "idc": "423",
+  "empresa": [
+    {
+      "ide": "317",
+      "razonSocial": "Transportes Automotores Colon S.R.L."
+    }
+  ],
+  "direccion": "Pellegrini 1104",
+  "localidad": "SAN SALVADOR DE JUJUY",
+  "provincia": "JUJUY",
+  "zona": "NACIONAL",
+  "ip": "172.30.23.2"
+},
+{
+  "idc": "424",
+  "empresa": [
+    {
+      "ide": "508",
+      "razonSocial": "TURITOUR SA"
+    }
+  ],
+  "direccion": "Boulogne Sur Mer 120",
+  "localidad": "CORONEL ROSALES",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.0.194"
+},
+{
+  "idc": "425",
+  "empresa": [
+    {
+      "ide": "318",
+      "razonSocial": "Cooperativa de Trabajo Palbus 2000 Limitada"
+    },
+    {
+      "ide": "351",
+      "razonSocial": "Cooperativa de Trabajo Palbus 2000 Limitada"
+    },
+    {
+      "ide": "358",
+      "razonSocial": "Cooperativa de Trabajo Palbus 2000 Limitada"
+    }
+  ],
+  "direccion": "Cabo San Pablo 1600 B° Antartida",
+  "localidad": "PÁLPALA",
+  "provincia": "JUJUY",
+  "zona": "NACIONAL",
+  "ip": "172.30.25.2"
+},
+{
+  "idc": "426",
+  "empresa": [
+    {
+      "ide": "509",
+      "razonSocial": "Compañía Belgrano SA"
+    }
+  ],
+  "direccion": "Rosale 47",
+  "localidad": "CORONEL ROSALES",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.0.210"
+},
+{
+  "idc": "427",
+  "empresa": [
+    {
+      "ide": "155",
+      "razonSocial": "TRANSPORTE AUTOMOTORES LA PLATA S.A."
+    }
+  ],
+  "direccion": "Monseñor Bufano 4626",
+  "localidad": "LA TABLADA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.27.2"
+},
+{
+  "idc": "428",
+  "empresa": [
+    {
+      "ide": "155",
+      "razonSocial": "TRANSPORTE AUTOMOTORES LA PLATA S.A."
+    }
+  ],
+  "direccion": "Monseñor Bufano 4512",
+  "localidad": "LA TABLADA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.28.2"
+},
+{
+  "idc": "430",
+  "empresa": [
+    {
+      "ide": "158",
+      "razonSocial": "TRANSPORTE LA UNION S.A."
+    },
+    {
+      "ide": "165",
+      "razonSocial": "UNION PLATENSE S.R.L."
+    },
+    {
+      "ide": "311",
+      "razonSocial": "EXPRESO LA PLATA BUENOS AIRES S.A"
+    }
+  ],
+  "direccion": "Calle 60 n° 2530 y 146",
+  "localidad": "LA PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.30.2"
+},
+{
+  "idc": "431",
+  "empresa": [
+    {
+      "ide": "158",
+      "razonSocial": "TRANSPORTE LA UNION S.A."
+    },
+    {
+      "ide": "165",
+      "razonSocial": "UNION PLATENSE S.R.L."
+    },
+    {
+      "ide": "311",
+      "razonSocial": "EXPRESO LA PLATA BUENOS AIRES S.A"
+    }
+  ],
+  "direccion": "Calle 134 entre 77 y 78",
+  "localidad": "LA PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.31.2"
+},
+{
+  "idc": "432",
+  "empresa": [
+    {
+      "ide": "158",
+      "razonSocial": "TRANSPORTE LA UNION S.A."
+    },
+    {
+      "ide": "165",
+      "razonSocial": "UNION PLATENSE S.R.L."
+    },
+    {
+      "ide": "311",
+      "razonSocial": "EXPRESO LA PLATA BUENOS AIRES S.A"
+    }
+  ],
+  "direccion": "Calle 615 y Ruta 11 (Km 8)",
+  "localidad": "LA PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.32.2"
+},
+{
+  "idc": "433",
+  "empresa": [
+    {
+      "ide": "158",
+      "razonSocial": "TRANSPORTE LA UNION S.A."
+    },
+    {
+      "ide": "165",
+      "razonSocial": "UNION PLATENSE S.R.L."
+    }
+  ],
+  "direccion": "Montevideo 5072",
+  "localidad": "BERISSO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.33.2"
+},
+{
+  "idc": "434",
+  "empresa": [
+    {
+      "ide": "165",
+      "razonSocial": "UNION PLATENSE S.R.L."
+    },
+    {
+      "ide": "311",
+      "razonSocial": "EXPRESO LA PLATA BUENOS AIRES S.A"
+    }
+  ],
+  "direccion": "Calle 508 entre 131 y 132 - Manuel B. Gonnet",
+  "localidad": "LA PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.34.2"
+},
+{
+  "idc": "435",
+  "empresa": [
+    {
+      "ide": "319",
+      "razonSocial": "Empresa de Transporte Automotor de Pasajeros General Savio SRL"
+    },
+    {
+      "ide": "365",
+      "razonSocial": "Empresa de Transporte Automotor de Pasajeros General Savio SRL"
+    }
+  ],
+  "direccion": "Tierra del Fuego esquina Estrecho de San Carlos B° Antártida",
+  "localidad": "Palpalá",
+  "provincia": "JUJUY",
+  "zona": "NACIONAL",
+  "ip": "172.30.35.2"
+},
+{
+  "idc": "436",
+  "empresa": [
+    {
+      "ide": "510",
+      "razonSocial": "Compañía Puntaltense SA"
+    }
+  ],
+  "direccion": "Mitre 257/261",
+  "localidad": "CORONEL ROSALES",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.0.226"
+},
+{
+  "idc": "437",
+  "empresa": [
+    {
+      "ide": "131",
+      "razonSocial": "LA CENTRAL DE ESCOBAR S.A."
+    }
+  ],
+  "direccion": "Ruta 9 Km 49,300 (Entre 20 de junio y Martin Fierro)",
+  "localidad": "ESCOBAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.37.2"
+},
+{
+  "idc": "438",
+  "empresa": [
+    {
+      "ide": "131",
+      "razonSocial": "LA CENTRAL DE ESCOBAR S.A."
+    }
+  ],
+  "direccion": "Av. Toro 609 y Lamadrid",
+  "localidad": "PDT. DERQUI - PILAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.38.2"
+},
+{
+  "idc": "439",
+  "empresa": [
+    {
+      "ide": "112",
+      "razonSocial": "EMPRESA DE TRANSPORTE SANTA RITA S.R.L."
+    }
+  ],
+  "direccion": "Ruta 210 Km 68",
+  "localidad": "BRANDSEN",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.39.2"
+},
+{
+  "idc": "440",
+  "empresa": [
+    {
+      "ide": "513",
+      "razonSocial": "Balcarbus SRL"
+    }
+  ],
+  "direccion": "Avenida San Martin (ruta prov 55) y 129",
+  "localidad": "BALCARCE",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.1.18"
+},
+{
+  "idc": "441",
+  "empresa": [
+    {
+      "ide": "102",
+      "razonSocial": "COMPAÑIA OMNIBUS 25 DE MAYO LINEA 278 S.A."
+    }
+  ],
+  "direccion": "Chicago 1056 (esq. Pasco)",
+  "localidad": "BERNAL",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.41.2"
+},
+{
+  "idc": "442",
+  "empresa": [
+    {
+      "ide": "101",
+      "razonSocial": "COMPAÑIA NOROESTE S.A.T."
+    }
+  ],
+  "direccion": "Comesaña 3758",
+  "localidad": "CIUDADELA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.42.2"
+},
+{
+  "idc": "443",
+  "empresa": [
+    {
+      "ide": "122",
+      "razonSocial": "EXPRESO EMPALME LOBOS S.R.L."
+    }
+  ],
+  "direccion": "Angueira 554",
+  "localidad": "LOBOS",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.43.2"
+},
+{
+  "idc": "444",
+  "empresa": [
+    {
+      "ide": "520",
+      "razonSocial": "EVHSA S.A."
+    }
+  ],
+  "direccion": "Humanes 1070",
+  "localidad": "SAN PEDRO",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.1.34"
+},
+{
+  "idc": "445",
+  "empresa": [
+    {
+      "ide": "95",
+      "razonSocial": "CIUDAD DE SAN FERNANDO S.A."
+    }
+  ],
+  "direccion": "Hipolito Yrigoyen 6444",
+  "localidad": "SAN FERNANDO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.45.2"
+},
+{
+  "idc": "446",
+  "empresa": [
+    {
+      "ide": "95",
+      "razonSocial": "CIUDAD DE SAN FERNANDO S.A."
+    }
+  ],
+  "direccion": "Herminia Brumana y Rio Tercero",
+  "localidad": "SAN MIGUEL",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.46.2"
+},
+{
+  "idc": "447",
+  "empresa": [
+    {
+      "ide": "288",
+      "razonSocial": "Patagonia Argentina S.R.L."
+    },
+    {
+      "ide": "289",
+      "razonSocial": "Transporte Diadema S.A."
+    }
+  ],
+  "direccion": "Congreso 1070",
+  "localidad": "COMODORO RIVADAVIA",
+  "provincia": "CHUBUT",
+  "zona": "NACIONAL",
+  "ip": "172.30.47.2"
+},
+{
+  "idc": "448",
+  "empresa": [
+    {
+      "ide": "288",
+      "razonSocial": "Patagonia Argentina S.R.L."
+    },
+    {
+      "ide": "289",
+      "razonSocial": "Transporte Diadema S.A."
+    }
+  ],
+  "direccion": "Dr Scocco (-45.863533, -67.474104)",
+  "localidad": "COMODORO RIVADAVIA",
+  "provincia": "CHUBUT",
+  "zona": "NACIONAL",
+  "ip": "172.30.48.2"
+},
+{
+  "idc": "449",
+  "empresa": [
+    {
+      "ide": "288",
+      "razonSocial": "Patagonia Argentina S.R.L."
+    },
+    {
+      "ide": "289",
+      "razonSocial": "Transporte Diadema S.A."
+    }
+  ],
+  "direccion": "Ingeniero Huergo 4827-4849",
+  "localidad": "COMODORO RIVADAVIA",
+  "provincia": "CHUBUT",
+  "zona": "NACIONAL",
+  "ip": "172.30.49.2"
+},
+{
+  "idc": "450",
+  "empresa": [
+    {
+      "ide": "291",
+      "razonSocial": "Transporte El 22 SRL"
+    },
+    {
+      "ide": "442",
+      "razonSocial": "Transporte Bahía SRL"
+    },
+    {
+      "ide": "568",
+      "razonSocial": "AUTOTRANSPORTE CEFERINO"
+    },
+    {
+      "ide": "569",
+      "razonSocial": "EMPRESA DE TTES. RAWSON S.R.L."
+    }
+  ],
+  "direccion": "México 253",
+  "localidad": "TRELEW",
+  "provincia": "CHUBUT",
+  "zona": "NACIONAL",
+  "ip": "172.30.50.2"
+},
+{
+  "idc": "451",
+  "empresa": [
+    {
+      "ide": "442",
+      "razonSocial": "Transporte Bahía SRL"
+    },
+    {
+      "ide": "528",
+      "razonSocial": "AUTOTRANSPORTE CEFERINO SRL"
+    },
+    {
+      "ide": "568",
+      "razonSocial": "AUTOTRANSPORTE CEFERINO"
+    },
+    {
+      "ide": "569",
+      "razonSocial": "EMPRESA DE TTES. RAWSON S.R.L."
+    }
+  ],
+  "direccion": "Mariano Moreno y Francisco Salas 96",
+  "localidad": "RAWSON",
+  "provincia": "CHUBUT",
+  "zona": "NACIONAL",
+  "ip": "172.30.51.2"
+},
+{
+  "idc": "452",
+  "empresa": [
+    {
+      "ide": "120",
+      "razonSocial": "EMPRESA NUEVE DE JULIO S.A.T."
+    },
+    {
+      "ide": "310",
+      "razonSocial": "MICROEXPRES S.A"
+    }
+  ],
+  "direccion": "Calle 115 esquina 40",
+  "localidad": "LA PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.52.2"
+},
+{
+  "idc": "453",
+  "empresa": [
+    {
+      "ide": "120",
+      "razonSocial": "EMPRESA NUEVE DE JULIO S.A.T."
+    },
+    {
+      "ide": "310",
+      "razonSocial": "MICROEXPRES S.A"
+    }
+  ],
+  "direccion": "31 n° 1889 Y 513 - HERNANDEZ",
+  "localidad": "LA PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.53.2"
+},
+{
+  "idc": "454",
+  "empresa": [
+    {
+      "ide": "528",
+      "razonSocial": "AUTOTRANSPORTE CEFERINO SRL"
+    },
+    {
+      "ide": "568",
+      "razonSocial": "AUTOTRANSPORTE CEFERINO"
+    },
+    {
+      "ide": "569",
+      "razonSocial": "EMPRESA DE TTES. RAWSON S.R.L."
+    }
+  ],
+  "direccion": "Ruta Nac N°3 km 1460",
+  "localidad": "TRELEW",
+  "provincia": "CHUBUT",
+  "zona": "NACIONAL",
+  "ip": "172.30.1.50"
+},
+{
+  "idc": "455",
+  "empresa": [
+    {
+      "ide": "115",
+      "razonSocial": "EMPRESA DEL OESTE S.A.T. GARAJE 1"
+    },
+    {
+      "ide": "115",
+      "razonSocial": "EMPRESA DEL OESTE S.A.T. GARAJE 1"
+    }
+  ],
+  "direccion": "Salta 84",
+  "localidad": "MORON",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.55.2"
+},
+{
+  "idc": "456",
+  "empresa": [
+    {
+      "ide": "115",
+      "razonSocial": "EMPRESA DEL OESTE S.A.T. GARAJE 2"
+    },
+    {
+      "ide": "115",
+      "razonSocial": "EMPRESA DEL OESTE S.A.T. GARAJE 2"
+    }
+  ],
+  "direccion": "Santa Marina 221 y Urdinarrain",
+  "localidad": "MORON",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.56.2"
+},
+{
+  "idc": "457",
+  "empresa": [
+    {
+      "ide": "115",
+      "razonSocial": "EMPRESA DEL OESTE S.A.T. GARAJE 3"
+    },
+    {
+      "ide": "115",
+      "razonSocial": "EMPRESA DEL OESTE S.A.T. GARAJE 3"
+    }
+  ],
+  "direccion": "Bartolomé Mitre 498 y calle Piovano 330",
+  "localidad": "MORENO",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.57.2"
+},
+{
+  "idc": "460",
+  "empresa": [
+    {
+      "ide": "145",
+      "razonSocial": "MICRO OMNIBUS PRIMERA JUNTA S.A."
+    }
+  ],
+  "direccion": "Diagonal los Quilmes entre 1108 y 1110",
+  "localidad": "FLORENCIO VARELA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.60.2"
+},
+{
+  "idc": "461",
+  "empresa": [
+    {
+      "ide": "215",
+      "razonSocial": "TRANSPORTES SAN JUAN BAUTISTA S.A"
+    },
+    {
+      "ide": "215",
+      "razonSocial": "TRANSPORTES SAN JUAN BAUTISTA S.A"
+    }
+  ],
+  "direccion": "Av. Calchaquí, entre juan Díaz Solís y carola Lorenzini",
+  "localidad": "FLORENCIO VARELA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.1.98"
+},
+{
+  "idc": "462",
+  "empresa": [
+    {
+      "ide": "98",
+      "razonSocial": "COMPAÑIA LA ISLEÑA S.R.L."
+    }
+  ],
+  "direccion": "De Benedetti y Camino del buen Aire (Calle 93 n° 8698)",
+  "localidad": "JOSE LEON SUAREZ / Lanzone",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.62.2"
+},
+{
+  "idc": "465",
+  "empresa": [
+    {
+      "ide": "117",
+      "razonSocial": "EMPRESA LINEA SIETE S.A.T."
+    },
+    {
+      "ide": "129",
+      "razonSocial": "EMPRESA FUERTE BARRAGAN"
+    },
+    {
+      "ide": "117",
+      "razonSocial": "EMPRESA LINEA SIETE S.A.T."
+    }
+  ],
+  "direccion": "Calle 22 y Calle 86",
+  "localidad": "LA PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.65.2"
+},
+{
+  "idc": "466",
+  "empresa": [
+    {
+      "ide": "117",
+      "razonSocial": "EMPRESA LINEA SIETE S.A.T."
+    },
+    {
+      "ide": "129",
+      "razonSocial": "EMPRESA FUERTE BARRAGAN"
+    },
+    {
+      "ide": "117",
+      "razonSocial": "EMPRESA LINEA SIETE S.A.T."
+    }
+  ],
+  "direccion": "Camino Rivadavia y Calle 130",
+  "localidad": "LA PLATA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.66.2"
+},
+{
+  "idc": "468",
+  "empresa": [
+    {
+      "ide": "98",
+      "razonSocial": "COMPAÑIA LA ISLEÑA S.R.L."
+    }
+  ],
+  "direccion": "Docente Serantes de Alvear 1700",
+  "localidad": "ESCOBAR",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.68.2"
+},
+{
+  "idc": "470",
+  "empresa": [
+    {
+      "ide": "196",
+      "razonSocial": "COOPERATIVA 6 DE JULIO"
+    }
+  ],
+  "direccion": "Colectora Norte 3287, Altura Ruta Nac. Nº9 Km 80.2 - CAMPANA (entre Juan Lavezzari y San Dellepiane)",
+  "localidad": "CAMPANA",
+  "provincia": "BUENOS AIRES",
+  "zona": "AMBA",
+  "ip": "172.30.70.2"
+},
+{
+  "idc": "480",
+  "empresa": [
+    {
+      "ide": "243",
+      "razonSocial": "EMPRESA RIO URUGUAY SRL"
+    }
+  ],
+  "direccion": "Comandante Andresito 34",
+  "localidad": "APÓSTOLES",
+  "provincia": "MISIONES",
+  "zona": "NACIONAL",
+  "ip": "172.30.80.2"
+},
+{
+  "idc": "482",
+  "empresa": [
+    {
+      "ide": "265",
+      "razonSocial": "Municipalidad de Venado Tuerto"
+    }
+  ],
+  "direccion": "Hipólito Yrigoyen 1737",
+  "localidad": "VENADO TUERTO",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.30.82.2"
+},
+{
+  "idc": "493",
+  "empresa": [
+    {
+      "ide": "234",
+      "razonSocial": "ETACER"
+    }
+  ],
+  "direccion": "Churruarin 758",
+  "localidad": "PARANA",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.30.93.2"
+},
+{
+  "idc": "494",
+  "empresa": [
+    {
+      "ide": "235",
+      "razonSocial": "TRANSPORTES FLUVIALES DEL LITORAL SA"
+    }
+  ],
+  "direccion": "Mártires del Ghetto de Varsovia 411",
+  "localidad": "PARANA",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.30.94.2"
+},
+{
+  "idc": "495",
+  "empresa": [
+    {
+      "ide": "236",
+      "razonSocial": "COOPERATIVA DE ELECTRICIDAD, SERVICIOS Y OBRAS PUBLICAS DE SAN BERNARDO"
+    }
+  ],
+  "direccion": "Santiago del Estero 2659",
+  "localidad": "SAN BERNARDO",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.95.2"
+},
+{
+  "idc": "496",
+  "empresa": [
+    {
+      "ide": "232",
+      "razonSocial": "COOPERATIVA DE PROVISION DE OBRAS, SERVICIOS PUBLICOS Y CONSUMOS LAS TONINAS"
+    }
+  ],
+  "direccion": "Av. Libertador 1370",
+  "localidad": "MAR DE AJÓ",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.96.2"
+},
+{
+  "idc": "497",
+  "empresa": [
+    {
+      "ide": "238",
+      "razonSocial": "COOPERATIVA DE PROVISION DE OBRAS Y SERVICIOS PUBLICOS DE SAN CLEMENTE DEL TUYU"
+    }
+  ],
+  "direccion": "Calle 25 y 10",
+  "localidad": "SAN CLEMENTE DEL TUYU",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.97.2"
+},
+{
+  "idc": "498",
+  "empresa": [
+    {
+      "ide": "232",
+      "razonSocial": "COOPERATIVA DE PROVISION DE OBRAS, SERVICIOS PUBLICOS Y CONSUMOS LAS TONINAS"
+    }
+  ],
+  "direccion": "Av. 26 esq. 17",
+  "localidad": "LAS TONINAS",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.98.2"
+},
+{
+  "idc": "510",
+  "empresa": [
+    {
+      "ide": "521",
+      "razonSocial": "MUNICIPALIDAD DE PUNTA INDIO"
+    }
+  ],
+  "direccion": "Circunvalacion 15, e/23 y 25",
+  "localidad": "PUNTA INDIO - VERONICA",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.30.1.82"
+},
+{
+  "idc": "529",
+  "empresa": [
+    {
+      "ide": "529",
+      "razonSocial": "AUTOTRANSPORTE DECANO SRL"
+    }
+  ],
+  "direccion": "Av. Libertad y Ruta 9",
+  "localidad": "LA BANDA",
+  "provincia": "SANTIAGO DEL ESTERO",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.146"
+},
+{
+  "idc": "530",
+  "empresa": [
+    {
+      "ide": "530",
+      "razonSocial": "JMF SRL"
+    }
+  ],
+  "direccion": "Calle Alegre S/N Barrio EL RINCON",
+  "localidad": "LA BANDA",
+  "provincia": "SANTIAGO DEL ESTERO",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.130"
+},
+{
+  "idc": "531",
+  "empresa": [
+    {
+      "ide": "531",
+      "razonSocial": "MAPO SRL"
+    }
+  ],
+  "direccion": "Rubia Moreno",
+  "localidad": "LA BANDA",
+  "provincia": "SANTIAGO DEL ESTERO",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.162"
+},
+{
+  "idc": "538",
+  "empresa": [
+    {
+      "ide": "538",
+      "razonSocial": "TRANSPORTE CITYBUS TIERRA DEL FUEGO SRL"
+    }
+  ],
+  "direccion": "Avda. Parque Industrial 833",
+  "localidad": "RIO GALLEGOS",
+  "provincia": "SANTA CRUZ",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.210"
+},
+{
+  "idc": "539",
+  "empresa": [
+    {
+      "ide": "539",
+      "razonSocial": "EMTUPSE"
+    }
+  ],
+  "direccion": "Av. Mitre 366",
+  "localidad": "CHIVILCOY",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.178"
+},
+{
+  "idc": "544",
+  "empresa": [
+    {
+      "ide": "544",
+      "razonSocial": "TRANSPORTE 9 DE JULIO S.A."
+    }
+  ],
+  "direccion": "Dinamarca 971/983",
+  "localidad": "TANDIL",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.169.34"
+},
+{
+  "idc": "545",
+  "empresa": [
+    {
+      "ide": "545",
+      "razonSocial": "TRANSPORTE GRAL. BELGRANO S.A."
+    }
+  ],
+  "direccion": "Ceferino Pedersen 2387",
+  "localidad": "TANDIL",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.169.82"
+},
+{
+  "idc": "546",
+  "empresa": [
+    {
+      "ide": "546",
+      "razonSocial": "TRANSPORTE Gral. RODRIGUEZ S.A."
+    }
+  ],
+  "direccion": "Av. Brasil 444",
+  "localidad": "TANDIL",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.169.50"
+},
+{
+  "idc": "547",
+  "empresa": [
+    {
+      "ide": "547",
+      "razonSocial": "TRANSPORTE CIUDAD DE TANDIL S.A."
+    }
+  ],
+  "direccion": "Caseros 1955",
+  "localidad": "TANDIL",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.169.114"
+},
+{
+  "idc": "548",
+  "empresa": [
+    {
+      "ide": "548",
+      "razonSocial": "TRANSPORTE LA NUEVA MOVEDIZA S.A."
+    }
+  ],
+  "direccion": "Juan B. Justo 757",
+  "localidad": "TANDIL",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.169.98"
+},
+{
+  "idc": "549",
+  "empresa": [
+    {
+      "ide": "549",
+      "razonSocial": "TRANSPORTE VILLA AGUIRRE S.A."
+    }
+  ],
+  "direccion": "Av. Lunghi 720",
+  "localidad": "TANDIL",
+  "provincia": "BUENOS AIRES",
+  "zona": "NACIONAL",
+  "ip": "172.18.169.66"
+},
+{
+  "idc": "551",
+  "empresa": [
+    {
+      "ide": "551",
+      "razonSocial": "COOPERATIVA 1ero DE SEPTIEMBREL TDA"
+    }
+  ],
+  "direccion": "Australia 3091",
+  "localidad": "GRAL. ROCA",
+  "provincia": "RIO NEGRO",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.194"
+},
+{
+  "idc": "554",
+  "empresa": [
+    {
+      "ide": "554",
+      "razonSocial": "COMPAÑÍA DE TRANSPORTES BERMEJO SRL"
+    }
+  ],
+  "direccion": "Av El Albañil (e/Los Hacheros y Colonia Pilar)",
+  "localidad": "RESISTENCIA",
+  "provincia": "CHACO",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.242"
+},
+{
+  "idc": "556",
+  "empresa": [
+    {
+      "ide": "556",
+      "razonSocial": "PLOTTIER"
+    }
+  ],
+  "direccion": "Ingeniero Imhoff 295",
+  "localidad": "CAPITAL",
+  "provincia": "NEUQUEN",
+  "zona": "NACIONAL",
+  "ip": "172.18.169.2"
+},
+{
+  "idc": "566",
+  "empresa": [
+    {
+      "ide": "566",
+      "razonSocial": "TATA RAPIDO SRL"
+    }
+  ],
+  "direccion": "Junin 6490",
+  "localidad": "ROSARIO",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.23.0.162"
+},
+{
+  "idc": "802",
+  "empresa": [
+    {
+      "ide": "413",
+      "razonSocial": "Delcausse Hermano S.R.L."
+    }
+  ],
+  "direccion": "Nagera 23",
+  "localidad": "GUALEGUAYCHU",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.18"
+},
+{
+  "idc": "803",
+  "empresa": [
+    {
+      "ide": "414",
+      "razonSocial": "El Verde S.R.L."
+    }
+  ],
+  "direccion": "Boulevard 2 de Abril 1990",
+  "localidad": "GUALEGUAYCHU",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.34"
+},
+{
+  "idc": "804",
+  "empresa": [
+    {
+      "ide": "415",
+      "razonSocial": "Esponda"
+    }
+  ],
+  "direccion": "Avenida Justo Irazusta 1630",
+  "localidad": "GUALEGUAYCHU",
+  "provincia": "ENTRE RIOS",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.50"
+},
+{
+  "idc": "805",
+  "empresa": [
+    {
+      "ide": "432",
+      "razonSocial": "Municipalidad de Rafaela"
+    }
+  ],
+  "direccion": "Av Ernesto Salva 1651",
+  "localidad": "RAFAELA",
+  "provincia": "SANTA FE",
+  "zona": "NACIONAL",
+  "ip": "172.18.166.98"
+},
+{
+  "idc": "811",
+  "empresa": [
+    {
+      "ide": "451",
+      "razonSocial": "AUT. PTE ALVEAR S.A. Y AUT. EL TRAPICHE S.R.L. UTE (Grupo 400)"
+    }
+  ],
+  "direccion": "Italia y Pedro Benegas",
+  "localidad": "Bº TRAPICHE",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.2"
+},
+{
+  "idc": "812",
+  "empresa": [
+    {
+      "ide": "452",
+      "razonSocial": "STM (Grupo 100)"
+    }
+  ],
+  "direccion": "Perú 2592",
+  "localidad": "CAPITAL",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.18"
+},
+{
+  "idc": "813",
+  "empresa": [
+    {
+      "ide": "453",
+      "razonSocial": "EMPRESA MAIPU S.R.L. (Grupo 200)"
+    }
+  ],
+  "direccion": "Elpidio Gonzalez y Arturo Gonzalez- Km11",
+  "localidad": "GUAYMALLÉN",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.34"
+},
+{
+  "idc": "814",
+  "empresa": [
+    {
+      "ide": "455",
+      "razonSocial": "Transporte de Pasajeros General Roca SRL (Grupo 500)"
+    }
+  ],
+  "direccion": "Libertad 1900",
+  "localidad": "GUAYMALLÉN",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.50"
+},
+{
+  "idc": "815",
+  "empresa": [
+    {
+      "ide": "454",
+      "razonSocial": "AUTOTRANSPORTES LOS ANDES Y EL CACIQUE S.A. UTE (Grupo 300)"
+    },
+    {
+      "ide": "458",
+      "razonSocial": "El Cacique SA (Grupo 900)"
+    }
+  ],
+  "direccion": "Castro 6315",
+  "localidad": "GUAYMALLÉN",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.66"
+},
+{
+  "idc": "816",
+  "empresa": [
+    {
+      "ide": "454",
+      "razonSocial": "AUTOTRANSPORTES LOS ANDES Y EL CACIQUE S.A. UTE (Grupo 300)"
+    }
+  ],
+  "direccion": "Rawson 235 esq Moreno",
+  "localidad": "LAS HERAS",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.82"
+},
+{
+  "idc": "817",
+  "empresa": [
+    {
+      "ide": "456",
+      "razonSocial": "Transportes El Plumerillo SA (Grupo 600)"
+    }
+  ],
+  "direccion": "Independencia 2690",
+  "localidad": "LAS HERAS",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.98"
+},
+{
+  "idc": "818",
+  "empresa": [
+    {
+      "ide": "454",
+      "razonSocial": "AUTOTRANSPORTES LOS ANDES Y EL CACIQUE S.A. UTE (Grupo 300)"
+    },
+    {
+      "ide": "456",
+      "razonSocial": "Transportes El Plumerillo SA (Grupo 600)"
+    },
+    {
+      "ide": "458",
+      "razonSocial": "El Cacique SA (Grupo 900)"
+    }
+  ],
+  "direccion": "Ecivit 1801",
+  "localidad": "LUJAN DE CUYO",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.114"
+},
+{
+  "idc": "819",
+  "empresa": [
+    {
+      "ide": "450",
+      "razonSocial": "EL TRAPICHE S.R.L. Y TRANSP. GRAL. BARTOLOME MITRE S.R.L. UTE (Grupo 700)"
+    }
+  ],
+  "direccion": "Roque Saenz Peaña y Embalse Potrerillos",
+  "localidad": "LUJAN DE CUYO",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.130"
+},
+{
+  "idc": "820",
+  "empresa": [
+    {
+      "ide": "450",
+      "razonSocial": "EL TRAPICHE S.R.L. Y TRANSP. GRAL. BARTOLOME MITRE S.R.L. UTE (Grupo 700)"
+    }
+  ],
+  "direccion": "1º de mayo y Krausse",
+  "localidad": "LUJAN DE CUYO",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.146"
+},
+{
+  "idc": "821",
+  "empresa": [
+    {
+      "ide": "457",
+      "razonSocial": "EMPRESA MAIPU S.R.L. (Grupo 800)"
+    }
+  ],
+  "direccion": "5 de Abril y San Martin",
+  "localidad": "MAIPÚ",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.162"
+},
+{
+  "idc": "822",
+  "empresa": [
+    {
+      "ide": "458",
+      "razonSocial": "El Cacique SA (Grupo 900)"
+    }
+  ],
+  "direccion": "Presidente Peron 455",
+  "localidad": "MAIPÚ",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.178"
+},
+{
+  "idc": "823",
+  "empresa": [
+    {
+      "ide": "452",
+      "razonSocial": "STM - TroleBus (Grupo 100)"
+    }
+  ],
+  "direccion": "Uriburu y Padre Vasquez",
+  "localidad": "MAIPÚ",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.194"
+},
+{
+  "idc": "824",
+  "empresa": [
+    {
+      "ide": "450",
+      "razonSocial": "EL TRAPICHE S.R.L. Y TRANSP. GRAL. BARTOLOME MITRE S.R.L. UTE (Grupo 700)"
+    },
+    {
+      "ide": "451",
+      "razonSocial": "AUT. PTE ALVEAR S.A. Y AUT. EL TRAPICHE S.R.L. UTE (Grupo 400)"
+    }
+  ],
+  "direccion": "Cervantes 1391",
+  "localidad": "GODOY CRUZ",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.226"
+},
+{
+  "idc": "825",
+  "empresa": [
+    {
+      "ide": "450",
+      "razonSocial": "EL TRAPICHE S.R.L. Y TRANSP. GRAL. BARTOLOME MITRE S.R.L. UTE (Grupo 700)"
+    }
+  ],
+  "direccion": "San Martín y Funes de Ugarteche",
+  "localidad": "LUJAN DE CUYO",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.167.210"
+},
+{
+  "idc": "827",
+  "empresa": [
+    {
+      "ide": "452",
+      "razonSocial": "STM (Grupo 100)"
+    }
+  ],
+  "direccion": "Carril Godoy Cruz 8143",
+  "localidad": "GUAYMALLÉN",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.50"
+},
+{
+  "idc": "828",
+  "empresa": [
+    {
+      "ide": "451",
+      "razonSocial": "AUT. PTE ALVEAR S.A. Y AUT. EL TRAPICHE S.R.L. UTE (Grupo 400)"
+    }
+  ],
+  "direccion": "Tálcáhuaño S/N .ntré Cháco y tái Cuevás - Sario supe",
+  "localidad": "GODOY CRUZ",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.66"
+},
+{
+  "idc": "829",
+  "empresa": [
+    {
+      "ide": "450",
+      "razonSocial": "EL TRAPICHE S.R.L. Y TRANSP. GRAL. BARTOLOME MITRE S.R.L. UTE (Grupo 700)"
+    }
+  ],
+  "direccion": "Bandera de Los Andes 1507",
+  "localidad": "Guaymallen",
+  "provincia": "MENDOZA",
+  "zona": "NACIONAL",
+  "ip": "172.18.168.82"
+}
+
+  ]
+  

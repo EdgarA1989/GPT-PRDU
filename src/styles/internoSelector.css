@@ -1,0 +1,52 @@
+.interno_updated {
+  grid-row: 4/5;
+  grid-column: 1/3;
+  margin-bottom: 1rem;
+}
+
+.form_internos {
+  height: 100%;
+  width: 100%;
+  grid-row: 5/6;
+  grid-column: 1/3;
+  display: flex;
+  margin-left: 3.8rem;
+}
+
+.mas_internos {
+  width: 50rem;
+}
+
+.span_internos {
+  transform: translateY(-50%);
+  top: 0.8rem;
+  left: 0.5rem;
+  font-size: 3.5rem;
+  color: #fff;
+  font-weight: 600;
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.agregar_interno {
+  font-size: 1.6rem;
+  user-select: none;
+}
+
+.quitar_interno {
+  margin-left: 0.3rem;
+  user-select: none;
+  font-size: 1.6rem;
+}
+
+.idTerminal {
+  width: 3.8rem;
+  margin-right: 0.2rem;
+  margin-top: 0.09rem;
+}
+
+.span_internos {
+  justify-content: flex-end;
+  transform: translateX(-11%);
+}
